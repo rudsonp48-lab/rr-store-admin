@@ -81,6 +81,25 @@ function decodeHtml(s: string): string {
     .trim();
 }
 
+function extractKyteImage(part: string): string {
+  const imgTags = part.match(/<img\b[^>]*>/gi) || [];
+  for (const tag of imgTags) {
+    const alt = (tag.match(/\balt="([^"]*)"/i)?.[1] || '').trim();
+    const cls = tag.match(/\bclass="([^"]*)"/i)?.[1] || '';
+    const src = tag.match(/\bsrc="([^"]+)"/i)?.[1] || '';
+    if (!src || src.startsWith('data:')) continue;
+    if (/^blur-/i.test(alt) || /\bblur-\[/.test(cls)) continue;
+    return decodeHtml(src).replace('thumb_280_', '');
+  }
+  for (const tag of imgTags) {
+    const src = tag.match(/\bsrc="([^"]+)"/i)?.[1] || '';
+    if (src && !src.startsWith('data:')) {
+      return decodeHtml(src).replace('thumb_280_', '');
+    }
+  }
+  return '';
+}
+
 function parseKyteCards(html: string): SousaRawItem[] {
   const items: SousaRawItem[] = [];
   const parts = html.split(/(?=href="\/pt-BR\/p\/)/).slice(1);
@@ -88,7 +107,6 @@ function parseKyteCards(html: string): SousaRawItem[] {
     const link = part.match(/^href="(\/pt-BR\/p\/[^"]+)"/);
     const name = part.match(/data-testid="name-product-home"[^>]*>([^<]*)</);
     const price = part.match(/data-testid="price-product-home"[^>]*>([^<]*)</);
-    const img = part.match(/<img[^>]*alt="(?!blur-)[^"]*"[^>]*src="([^"]+)"/);
     if (!name || !price) continue;
     const rawPrice = decodeHtml(price[1]).replace(/[^\d,.]/g, '');
     const preco = rawPrice ? Number(rawPrice.replace(/\./g, '').replace(',', '.')) || 0 : 0;
@@ -99,7 +117,7 @@ function parseKyteCards(html: string): SousaRawItem[] {
       id: `sousa-${key}`,
       nome: decodeHtml(name[1]).replace(/\s+/g, ' '),
       preco,
-      imagem: img ? decodeHtml(img[1]).replace('thumb_280_', '') : '',
+      imagem: extractKyteImage(part),
       esgotado: /esgotado|sem estoque/i.test(part.slice(0, 2500)),
       categoriaSousa: 'kyte-live',
     });

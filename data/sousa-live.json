@@ -1,26 +1,8 @@
 {
-  "syncedAt": "2026-11-07T15:40:02.639Z",
+  "syncedAt": "2026-12-11T18:43:15.192Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 107,
+  "count": 129,
   "products": [
-    {
-      "link": "/pt-BR/p/cel-honor-play20a-128gb-azul/1793115744077-yQqe8",
-      "nome": "CEL.HONOR PLAY20A 128GB AZUL",
-      "preco": 830,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F3C01B3AF-4276-46CA-9402-0E5B63495040.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1793115744077-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-honor-play20a-128gb-preto/1793116032662-yQqe8",
-      "nome": "CEL.HONOR PLAY20A 128GB PRETO",
-      "preco": 830,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F3C01B3AF-4276-46CA-9402-0E5B63495040.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1793116032662-yQqe8",
-      "categoriaSousa": "celulares"
-    },
     {
       "link": "/pt-BR/p/cel-honor-play20c-64gb-4ram-gold/1793116095145-yQqe8",
       "nome": "CEL.HONOR PLAY20C 64GB 4RAM GOLD",
@@ -49,135 +31,180 @@
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-iphone-18-pro-max-silver-256gb-model-a3257/1793371952663-yQqe8",
-      "nome": "CEL.iPhone 18 Pro Max Silver 256GB Model A3257 🇺🇸",
-      "preco": 8600,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F9C973842-7E81-44C1-AF1B-02B908A8D779.jpg?alt=media",
+      "link": "/pt-BR/p/cel-note-14s-azul-256gb-8ram/1770773474074-yQqe8",
+      "nome": "CEL.NOTE 14S AZUL 256GB 8RAM",
+      "preco": 1500,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FFD41ED82-9FFF-4101-8AD4-3C8D3524D43F.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1793371952663-yQqe8",
+      "id": "sousa-1770773474074-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-note-14s-preto-256gb-8ram/1770773426066-yQqe8",
+      "nome": "CEL.NOTE 14S PRETO 256GB 8RAM",
+      "preco": 1500,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F383D9284-90C7-4B7B-A6DA-FBD80B29FC18.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1770773426066-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
       "link": "/pt-BR/p/cel-note-15-pro-5g-preto-256gb-8ram/1772545321513-yQqe8",
       "nome": "CEL.NOTE 15 PRO 5G PRETO 256GB 8RAM",
-      "preco": 1800,
+      "preco": 2000,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F860C4D7D-819D-456F-BBB0-995AB125A458.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1772545321513-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-note-17-preto-256gb-8ram/1789736359239-yQqe8",
-      "nome": "CEL.NOTE 17 PRETO 256GB 8RAM",
-      "preco": 1430,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBB94FC09-8D33-4A69-9639-9BD1ED6C45D5.jpg?alt=media",
+      "link": "/pt-BR/p/cel-note-15-pro-plus-azul-512gb-5g/1772544689166-yQqe8",
+      "nome": "CEL.NOTE 15 PRO PLUS AZUL 512GB 5G",
+      "preco": 2600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8145DEFD-3EEF-4698-8116-9EAB2BD3ECB7.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1789736359239-yQqe8",
+      "id": "sousa-1772544689166-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-note-17-pro-5g-azul-256gb-8ram/1793979228876-yQqe8",
-      "nome": "CEL.NOTE 17 PRO 5G AZUL 256GB 8RAM",
-      "preco": 2050,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE125EC18-B3B8-4AD3-AA07-929E35BDDA65.jpg?alt=media",
+      "link": "/pt-BR/p/cel-note-15-pro-plus-marron-512gb-5g/1797008385559-yQqe8",
+      "nome": "CEL.NOTE 15 PRO PLUS MARRON 512GB 5G",
+      "preco": 2600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8145DEFD-3EEF-4698-8116-9EAB2BD3ECB7.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1793979228876-yQqe8",
+      "id": "sousa-1797008385559-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-note-17-pro-5g-preto-256gb-8ram/1791309655443-yQqe8",
-      "nome": "CEL.NOTE 17 PRO 5G PRETO 256GB 8RAM",
-      "preco": 2050,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE125EC18-B3B8-4AD3-AA07-929E35BDDA65.jpg?alt=media",
+      "link": "/pt-BR/p/cel-note-15-pro-plus-preto-512gb-5g/1797008335074-yQqe8",
+      "nome": "CEL.NOTE 15 PRO PLUS PRETO 512GB 5G",
+      "preco": 2600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8145DEFD-3EEF-4698-8116-9EAB2BD3ECB7.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1791309655443-yQqe8",
+      "id": "sousa-1797008335074-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-c71-azul-128gb-4ram/1772555627688-yQqe8",
+      "nome": "CEL.POCO C71 AZUL 128GB 4RAM",
+      "preco": 820,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FCBFD9A8F-A76C-4D73-A351-33BE2637C0E7.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1772555627688-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
       "link": "/pt-BR/p/cel-poco-c85-preto-256gb-8ram/1768578859521-yQqe8",
       "nome": "CEL.POCO C85 PRETO 256GB 8RAM",
-      "preco": 1100,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8F5DA6AB-C309-4A2C-B894-268DC7F5D7B1.jpg?alt=media",
+      "preco": 1150,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F0F1C5B9F-D317-453B-9C33-C3338D10612D.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1768578859521-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-poco-m7-azul-256gb-8ram-4g/1793980085961-yQqe8",
-      "nome": "CEL.POCO M7 AZUL 256GB 8RAM 4G",
-      "preco": 1120,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6049C125-C0BA-441D-B824-A5EAC8E8D861.jpg?alt=media",
+      "link": "/pt-BR/p/cel-poco-c85-roxo-256gb-8ram/1768579573916-yQqe8",
+      "nome": "CEL.POCO C85 ROXO 256GB 8RAM",
+      "preco": 1150,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F9FF50ED6-8D8C-4F78-BDA0-20F282CA971E.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1793980085961-yQqe8",
+      "id": "sousa-1768579573916-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-poco-m7-prata-256gb-8ram-4g/1793980128892-yQqe8",
-      "nome": "CEL.POCO M7 PRATA 256GB 8RAM 4G",
-      "preco": 1120,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6049C125-C0BA-441D-B824-A5EAC8E8D861.jpg?alt=media",
+      "link": "/pt-BR/p/cel-poco-c85-verde-256gb-8ram/1768579777674-yQqe8",
+      "nome": "CEL.POCO C85 VERDE 256GB 8RAM",
+      "preco": 1150,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F237CE1FF-4891-4A6A-811F-A581D5F4C524.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1793980128892-yQqe8",
+      "id": "sousa-1768579777674-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-poco-m7-preto-256gb-8ram-4g/1793979950018-yQqe8",
-      "nome": "CEL.POCO M7 PRETO 256GB 8RAM 4G",
-      "preco": 1120,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6049C125-C0BA-441D-B824-A5EAC8E8D861.jpg?alt=media",
+      "link": "/pt-BR/p/cel-poco-x8-pro-amarelo-256gb-8ram-5g/1797008950384-yQqe8",
+      "nome": "CEL.POCO X8 PRO AMARELO 256GB 8RAM 5G",
+      "preco": 2600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B6245D7-17D7-43D2-B899-BB9843BC8C78.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1793979950018-yQqe8",
+      "id": "sousa-1797008950384-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-poco-m8-5g-preto-512gb-12ram/1793115591657-yQqe8",
-      "nome": "CEL.POCO M8 5G PRETO 512GB 12RAM",
-      "preco": 1600,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F096F907E-EAFD-4FF1-85BE-74532359B3AB.jpg?alt=media",
+      "link": "/pt-BR/p/cel-poco-x8-pro-branco-256gb-8ram-5g/1791562282624-yQqe8",
+      "nome": "CEL.POCO X8 PRO BRANCO 256GB 8RAM 5G",
+      "preco": 2600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B6245D7-17D7-43D2-B899-BB9843BC8C78.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1793115591657-yQqe8",
+      "id": "sousa-1791562282624-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-poco-m8-5g-silver-512gb-12ram/1793979327012-yQqe8",
-      "nome": "CEL.POCO M8 5G SILVER 512GB 12RAM",
-      "preco": 1600,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F096F907E-EAFD-4FF1-85BE-74532359B3AB.jpg?alt=media",
+      "link": "/pt-BR/p/cel-poco-x8-pro-preto-256gb-8ram-5g/1790268891614-yQqe8",
+      "nome": "CEL.POCO X8 PRO PRETO 256GB 8RAM 5G",
+      "preco": 2600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B6245D7-17D7-43D2-B899-BB9843BC8C78.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1793979327012-yQqe8",
+      "id": "sousa-1790268891614-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-realme-c71-5g-preto-256gb-8ram/1780410161140-yQqe8",
-      "nome": "Cel.realme c71 5G preto 256GB 8RAM",
-      "preco": 1100,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F3EAF3F94-91B8-4DB7-9791-5F57CC942814.jpg?alt=media",
+      "link": "/pt-BR/p/cel-poco-x8-pro-verde-256gb-8ram-5g/1797008884970-yQqe8",
+      "nome": "CEL.POCO X8 PRO VERDE 256GB 8RAM 5G",
+      "preco": 2600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B6245D7-17D7-43D2-B899-BB9843BC8C78.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1780410161140-yQqe8",
+      "id": "sousa-1797008884970-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/filtro-dps-3p-clamper-energia-3-tr/1776457691632-yQqe8",
-      "nome": "FILTRO DPS 3P CLAMPER ENERGIA 3 TR",
-      "preco": 60,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F00675BD0-FA22-4055-896D-D3CDEA158480.jpg?alt=media",
+      "link": "/pt-BR/p/cel-realme-c73-verde-256gb-8ram/1769793158353-yQqe8",
+      "nome": "CEL.REALME C73 VERDE 256GB 8RAM",
+      "preco": 1070,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F0ACF156C-D971-4084-BD70-B796D89674D0.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1776457691632-yQqe8",
-      "categoriaSousa": "clamper"
+      "id": "sousa-1769793158353-yQqe8",
+      "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/base-carregamento-dualsense-ps5/1767963983753-yQqe8",
-      "nome": "BASE CARREGAMENTO DUALSENSE PS5",
-      "preco": 150,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F02CEC84D-7C7E-431D-90BC-E7FF45548383.jpg?alt=media",
+      "link": "/pt-BR/p/cel-samsung-a17-nfc-cinza-256gb-8ram/1787663486485-yQqe8",
+      "nome": "CEL.SAMSUNG A17 NFC CINZA 256GB 8RAM",
+      "preco": 1050,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FF1139485-4BB1-4113-B050-D6B8116B4115.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1767963983753-yQqe8",
-      "categoriaSousa": "gamer"
+      "id": "sousa-1787663486485-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-x7-pro-512gb-verde-12ram-5g/1774976321957-yQqe8",
+      "nome": "CEL.X7 PRO 512GB VERDE 12RAM 5G",
+      "preco": 2500,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F5FBB6817-8F94-4474-8747-C0029E3D7228.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1774976321957-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-x7-pro-preto-512gb-12ram-5g/1770384233054-yQqe8",
+      "nome": "CEL.X7 PRO PRETO 512GB 12RAM 5G",
+      "preco": 2500,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F1DE7C347-CB32-46E1-82DD-E2D0A1C69277.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1770384233054-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-xiaomi-17t-preto-512gb-12ram/1787665411540-yQqe8",
+      "nome": "CEL.XIAOMI 17T PRETO 512GB 12RAM",
+      "preco": 3600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FA5FFFDA8-A66D-48F8-9844-1350ACA450C1.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1787665411540-yQqe8",
+      "categoriaSousa": "celulares"
     },
     {
       "link": "/pt-BR/p/controle-play-5-branco/1767716581479-yQqe8",
       "nome": "CONTROLE PLAY 5 BRANCO",
-      "preco": 360,
+      "preco": 380,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F93E47CAD-54E0-41E6-A37E-9A1A1DCB1459.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1767716581479-yQqe8",
@@ -186,7 +213,7 @@
     {
       "link": "/pt-BR/p/controle-play-5-camuflado/1767893559861-yQqe8",
       "nome": "CONTROLE PLAY 5 CAMUFLADO",
-      "preco": 360,
+      "preco": 380,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8E5B6C7E-447F-4AFF-B9D2-BB2AFB48AEC3.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1767893559861-yQqe8",
@@ -195,10 +222,19 @@
     {
       "link": "/pt-BR/p/controle-play-5-preto/1767716516871-yQqe8",
       "nome": "CONTROLE PLAY 5 PRETO",
-      "preco": 360,
+      "preco": 380,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBF0E423A-9CD1-4ABB-AFBE-3BDCCB54B7BF.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1767716516871-yQqe8",
+      "categoriaSousa": "gamer"
+    },
+    {
+      "link": "/pt-BR/p/controle-play-5-vermelho/1784818361176-yQqe8",
+      "nome": "Controle play 5 vermelho",
+      "preco": 380,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FFC29C891-0617-4D41-96D5-DD99DAB47E51.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1784818361176-yQqe8",
       "categoriaSousa": "gamer"
     },
     {
@@ -229,24 +265,6 @@
       "categoriaSousa": "gamer"
     },
     {
-      "link": "/pt-BR/p/console-sem-disco-playstation-5-digital-825gb/1784818570967-yQqe8",
-      "nome": "🇧🇷 CONSOLE SEM DISCO PLAYSTATION 5 DIGITAL 825GB",
-      "preco": 4000,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F39B90FC9-E970-40A0-83CB-14F0255314FF.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1784818570967-yQqe8",
-      "categoriaSousa": "gamer"
-    },
-    {
-      "link": "/pt-BR/p/console-sem-disco-playstation-5-digital-825gb-com-2-jogos/1792594697718-yQqe8",
-      "nome": "🇧🇷 CONSOLE SEM DISCO PLAYSTATION 5 DIGITAL 825GB COM 2 JOGOS",
-      "preco": 4050,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FF59F3074-C00E-46D3-BE07-3B99E348820E.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1792594697718-yQqe8",
-      "categoriaSousa": "gamer"
-    },
-    {
       "link": "/pt-BR/p/fone-bluetooth-philips-tah2209bt/1780587432237-yQqe8",
       "nome": "Fone Bluetooth Philips TAH2209BT",
       "preco": 105,
@@ -274,39 +292,12 @@
       "categoriaSousa": "fones"
     },
     {
-      "link": "/pt-BR/p/fone-buds-8-active-preto/1780422492962-yQqe8",
-      "nome": "FONE BUDS 8 ACTIVE PRETO",
-      "preco": 105,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBC343501-A8F2-4921-87F8-FCAF7DA24DE9.jpg?alt=media",
+      "link": "/pt-BR/p/jbl-fone-c50hi-preto-c-fio-p2/1793543489459-yQqe8",
+      "nome": "Jbl FONE C50HI PRETO C/FIO P2",
+      "preco": 45,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FA5241B59-886F-4731-BD85-C6E54C1DDD00.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1780422492962-yQqe8",
-      "categoriaSousa": "fones"
-    },
-    {
-      "link": "/pt-BR/p/realme-buds-clip-ai-preto/1786562869235-yQqe8",
-      "nome": "Realme Buds CLIP Ai Preto",
-      "preco": 310,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FA0AFF56A-4317-4986-950A-A4F25FAE4C4B.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1786562869235-yQqe8",
-      "categoriaSousa": "fones"
-    },
-    {
-      "link": "/pt-BR/p/realme-buds-t200-lite-cinza/1778615880297-yQqe8",
-      "nome": "REALME BUDS T200 Lite CINZA",
-      "preco": 95,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDC0E3E92-C0BA-41E1-88A9-AF5091E74637.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1778615880297-yQqe8",
-      "categoriaSousa": "fones"
-    },
-    {
-      "link": "/pt-BR/p/realme-buds-t200-lite-preto/1756238854286-yQqe8",
-      "nome": "REALME BUDS T200 Lite PRETO",
-      "preco": 95,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F44102100-E2C6-4877-A0C5-B0514A7BF319.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1756238854286-yQqe8",
+      "id": "sousa-1793543489459-yQqe8",
       "categoriaSousa": "fones"
     },
     {
@@ -328,24 +319,6 @@
       "categoriaSousa": "fones"
     },
     {
-      "link": "/pt-BR/p/redmi-buds-8-active-branco/1782832234308-yQqe8",
-      "nome": "REDMI BUDS 8 ACTIVE BRANCO",
-      "preco": 105,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F127F03B6-4815-4294-8C3D-4B323393133F.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1782832234308-yQqe8",
-      "categoriaSousa": "fones"
-    },
-    {
-      "link": "/pt-BR/p/earpods-usb-c-apple-original/1724244882304-yQqe8",
-      "nome": "EarPods USB-C Apple Original",
-      "preco": 95,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F9AEE2F14-33C9-4ECC-B517-AAA0D4A0EFB6.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1724244882304-yQqe8",
-      "categoriaSousa": "fones"
-    },
-    {
       "link": "/pt-BR/p/fone-moripods/1723501658651-yQqe8",
       "nome": "Fone moriPods",
       "preco": 110,
@@ -353,24 +326,6 @@
       "esgotado": false,
       "id": "sousa-1723501658651-yQqe8",
       "categoriaSousa": "fones"
-    },
-    {
-      "link": "/pt-BR/p/aa-alkaline-4-pilhas-toshiba/1764767828278-yQqe8",
-      "nome": "AA ALKALINE 4 PILHAS TOSHIBA",
-      "preco": 8,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBJZutrXjyxGHOr%2BPO4u5UQ%3D%3D.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1764767828278-yQqe8",
-      "categoriaSousa": "pilha"
-    },
-    {
-      "link": "/pt-BR/p/carregador-toshiba-aa-c-4-2-600mah/1723501191518-yQqe8",
-      "nome": "CARREGADOR TOSHIBA AA C/4 2.600mAh",
-      "preco": 99,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F701BEB30-3912-4897-86F5-FEF004824377.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1723501191518-yQqe8",
-      "categoriaSousa": "pilha"
     },
     {
       "link": "/pt-BR/p/cartela-de-bat-toshiba-cr2032-3v/1764879898322-yQqe8",
@@ -388,15 +343,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB4B9D2AC-E911-4F06-AE07-706C31A8DA4E.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1739291498249-yQqe8",
-      "categoriaSousa": "pilha"
-    },
-    {
-      "link": "/pt-BR/p/pilha-aaa-c2-recarregaveis/1762298990470-yQqe8",
-      "nome": "Pilha AAA c/2 RECARREGÁVEIS",
-      "preco": 25,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F2QV36nsXhW%2BrOHFbNPtgMg%3D%3D.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1762298990470-yQqe8",
       "categoriaSousa": "pilha"
     },
     {
@@ -418,9 +364,18 @@
       "categoriaSousa": "camera"
     },
     {
+      "link": "/pt-BR/p/camera-xiaomi-360-c201/1723501381340-yQqe8",
+      "nome": "Câmera Xiaomi 360 C201",
+      "preco": 140,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB7E32CF4-FAD2-4FC0-B4D4-44AC9580A540.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1723501381340-yQqe8",
+      "categoriaSousa": "camera"
+    },
+    {
       "link": "/pt-BR/p/camera-xiaomi-c100/1777051358492-yQqe8",
       "nome": "Câmera Xiaomi C100",
-      "preco": 125,
+      "preco": 135,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6C2DFEF4-92B2-4F9D-BDE8-D0CA5220212F.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1777051358492-yQqe8",
@@ -429,34 +384,34 @@
     {
       "link": "/pt-BR/p/fire-tv-stick-4k-amazon/1770126815835-yQqe8",
       "nome": "FIRE TV STICK 4K AMAZON",
-      "preco": 260,
+      "preco": 270,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FCA911F88-5404-4FBD-A2F9-7D475F8BF7E4.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1770126815835-yQqe8",
       "categoriaSousa": "aparelhos-para-tv"
     },
     {
-      "link": "/pt-BR/p/fire-tv-stick-hd-wi-fi-6/1769173200268-yQqe8",
-      "nome": "FIRE TV STICK HD WI-FI 6",
-      "preco": 200,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F1577C5D0-8E19-47ED-A98F-B8C864B7C557.jpg?alt=media",
+      "link": "/pt-BR/p/kit-starlink-mini-x-internet-via-satelite-antena-mini-router/1767729945813-yQqe8",
+      "nome": "KIT STARLINK MINI X INTERNET VIA SATELITE (ANTENA MINI + ROUTER)",
+      "preco": 419.99,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F872333DA-0211-4122-87E4-F1860404F760.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1769173200268-yQqe8",
+      "id": "sousa-1767729945813-yQqe8",
       "categoriaSousa": "aparelhos-para-tv"
     },
     {
-      "link": "/pt-BR/p/tv-box-tomate/1781616044371-yQqe8",
-      "nome": "TV BOX tomate",
-      "preco": 170,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB4D83208-4CCA-4E19-BE80-05AAE58CA5A9.jpg?alt=media",
+      "link": "/pt-BR/p/tv-stick-android/1796138992312-yQqe8",
+      "nome": "TV STICK ANDROID",
+      "preco": 120,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F2XPXo0F%2BJlkr6a2CgeFbaQ%3D%3D.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1781616044371-yQqe8",
+      "id": "sousa-1796138992312-yQqe8",
       "categoriaSousa": "aparelhos-para-tv"
     },
     {
       "link": "/pt-BR/p/unitv-s1/1781277290055-yQqe8",
       "nome": "Unitv S1",
-      "preco": 340,
+      "preco": 370,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FAD890252-F13F-4B68-8C0E-34746DC1FB56.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1781277290055-yQqe8",
@@ -465,7 +420,7 @@
     {
       "link": "/pt-BR/p/unitv-v10/1781277236695-yQqe8",
       "nome": "Unitv v10",
-      "preco": 220,
+      "preco": 230,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FD08DD803-2818-41E4-AEFE-9DE9A758D305.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1781277236695-yQqe8",
@@ -490,6 +445,42 @@
       "categoriaSousa": "aparelhos-para-tv"
     },
     {
+      "link": "/pt-BR/p/cabo-fortrek-usbc-to-usbc-2m-3a-u222-black-edition/1764877669056-yQqe8",
+      "nome": "CABO FORTREK USB-C to USB-C 2M 3A U222 BLACK EDITION",
+      "preco": 13,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FAE869300-0827-4FF9-866E-8D91D6A76FC7.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1764877669056-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/cabo-fortrek-usbc-usbc-1m-preto-u221-fortrek/1768445466373-yQqe8",
+      "nome": "CABO FORTREK USBC -USBC 1M PRETO U221 FORTREK",
+      "preco": 9,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F85C87065-8561-4356-8F3C-DA4D4ADBBA90.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1768445466373-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/cabo-hdmi-1-5m-4k-2-0-fortrek-hd201/1780604222381-yQqe8",
+      "nome": "CABO HDMI 1.5M 4K 2.0 FORTREK HD201",
+      "preco": 10,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F88904E5D-AF25-4185-8D03-F85BAD1C2590.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1780604222381-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/cabo-hdmi-1m-2-0-fortrek/1767982559744-yQqe8",
+      "nome": "CABO HDMI 1M 2.0 FORTREK",
+      "preco": 9,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6EF15908-E83F-45FB-A9EE-EE74895CC46B.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1767982559744-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
       "link": "/pt-BR/p/cabo-hdmi-25-metros-90-ok/1782501120138-yQqe8",
       "nome": "CABO HDMI 2,5 metros 90' ok",
       "preco": 20,
@@ -499,21 +490,147 @@
       "categoriaSousa": "fortrek"
     },
     {
-      "link": "/pt-BR/p/caixa-gaming-speaker-black-hawk-p2-6w/1788630608985-yQqe8",
-      "nome": "CAIXA GAMING SPEAKER BLACK HAWK P2 6w",
-      "preco": 60,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F59C87D92-862C-4B51-BCE7-F7428866BE93.jpg?alt=media",
+      "link": "/pt-BR/p/cabo-hdmi-3-metros-4k-fortrek/1725039413397-yQqe8",
+      "nome": "CABO HDMI 3 METROS 4k FORTREK",
+      "preco": 17,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8D1BB6F5-20E2-471A-BB64-AA4596B44115.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1788630608985-yQqe8",
+      "id": "sousa-1725039413397-yQqe8",
       "categoriaSousa": "fortrek"
     },
     {
-      "link": "/pt-BR/p/gabinete-atx-clarity-max-preto-fortrek/1768445335969-yQqe8",
-      "nome": "GABINETE ATX CLARITY MAX PRETO FORTREK",
-      "preco": 240,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FAF1EBC56-8021-424D-BFDD-AC7A964A6F38.jpg?alt=media",
+      "link": "/pt-BR/p/cabo-usb-x-usb-c-1m-fortrek-u111-preto/1780604627543-yQqe8",
+      "nome": "Cabo usb x usb-c 1m Fortrek U111 preto",
+      "preco": 8,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F3382A71E-F246-4DAD-932B-2F33B3882096.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1768445335969-yQqe8",
+      "id": "sousa-1780604627543-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/cadeira-ergonomica-fortrek/1785545856696-yQqe8",
+      "nome": "Cadeira Ergonômica Fortrek",
+      "preco": 650,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F039361E6-0788-4E7A-BE41-31F4C6AA277E.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1785545856696-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/caixa-de-som-fortrek-sonar-bt/1780604311428-yQqe8",
+      "nome": "CAIXA DE SOM FORTREK SONAR BT",
+      "preco": 75,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FH4OtcTu3ZZtBiiOcqjQv5A%3D%3D.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1780604311428-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/combo-teclado-fortrek-mouse-c13-usb-fortrek/1744204364748-yQqe8",
+      "nome": "COMBO TECLADO FORTREK + MOUSE C13 USB FORTREK",
+      "preco": 32,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FF33B07C2-3A06-4BE4-8EB7-D21751B2333B.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1744204364748-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/cooler-fan-frosty-fortrek-preto/1761246971517-yQqe8",
+      "nome": "COOLER FAN FROSTY FORTREK PRETO",
+      "preco": 30,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F387AD496-A015-4E76-8FFD-6B30FBA089D3.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1761246971517-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/fone-auricular-bt-hws2-fortrek/1776535043365-yQqe8",
+      "nome": "FONE AURICULAR BT HWS2 FORTREK",
+      "preco": 50,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FC0A33444-F722-492D-A559-65227B8EDAE6.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1776535043365-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/fone-fortrek-black-hawk/1733420780844-yQqe8",
+      "nome": "Fone fortrek black hawk",
+      "preco": 110,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6DEF04F0-AF3B-4368-8401-70C87B3F653B.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1733420780844-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/fone-fortrek-hbt1/1744910763032-yQqe8",
+      "nome": "FONE FORTREK HBT1",
+      "preco": 48,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FC5E26CAE-142B-4B3E-B66A-1178B41A3A08.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1744910763032-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/fone-fortrek-holt/1733420424069-yQqe8",
+      "nome": "FONE FORTREK HOLT",
+      "preco": 75,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F15EF6704-60B4-41C7-88BC-280FF2A35E27.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1733420424069-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/fone-fortrek-hws1-bluetooth/1742650097809-yQqe8",
+      "nome": "FONE FORTREK HWS1 BLUETOOTH",
+      "preco": 58,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B9FEC73-8DD4-434E-9BED-7E495060707F.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1742650097809-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/fone-fortrek-vickers/1733420600489-yQqe8",
+      "nome": "Fone fortrek Vickers",
+      "preco": 90,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F573D1E45-CF27-43E4-A5FC-2E8D538D0B53.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1733420600489-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/fone-wired-fortrek-usb-c-earphone-ie210-fortrek-branco/1791667120734-yQqe8",
+      "nome": "FONE WIRED FORTREK USB-C EARPHONE IE210 FORTREK BRANCO",
+      "preco": 20,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBBD914BA-082E-4C2A-98BD-57644ED8D09D.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1791667120734-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/fone-wired-fortrek-usb-c-earphone-ie210-fortrek-preto/1768445802931-yQqe8",
+      "nome": "FONE WIRED FORTREK USB-C EARPHONE IE210 FORTREK PRETO",
+      "preco": 20,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBBD914BA-082E-4C2A-98BD-57644ED8D09D.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1768445802931-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/fonte-atx-fortrek-200w-s-cabo-pws-2003/1756404962506-yQqe8",
+      "nome": "FONTE ATX FORTREK 200w S/CABO PWS-2003",
+      "preco": 50,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB799A3EC-2A52-49EA-B453-D81D86740918.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1756404962506-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/fonte-atx-fortrek-500w-black-hawk-80plus/1756405177807-yQqe8",
+      "nome": "FONTE ATX FORTREK 500w BLACK HAWK 80PLUS",
+      "preco": 220,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F3BA057C5-DDC9-4756-8712-E8BC574DB2E2.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1756405177807-yQqe8",
       "categoriaSousa": "fortrek"
     },
     {
@@ -526,66 +643,57 @@
       "categoriaSousa": "fortrek"
     },
     {
-      "link": "/pt-BR/p/hub-controladora-rgb-h66f-aero-cool/1787855402119-yQqe8",
-      "nome": "HUB CONTROLADORA RGB H66F Aero Cool",
-      "preco": 50,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F821C004F-B86D-4291-A095-3C6AC67F9D77.jpg?alt=media",
+      "link": "/pt-BR/p/gabinete-clarity-preto-83456/1764871925895-yQqe8",
+      "nome": "GABINETE CLARITY PRETO 83456",
+      "preco": 160,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FC4EA44B2-291A-4707-A650-5B05A2675637.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1787855402119-yQqe8",
+      "id": "sousa-1764871925895-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/headphone-anc-deep-fortrek/1776535413938-yQqe8",
+      "nome": "HEADPHONE ANC DEEP FORTREK",
+      "preco": 100,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FMfWOfpESryFMzslZer8Jzg%3D%3D.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1776535413938-yQqe8",
       "categoriaSousa": "fortrek"
     },
     {
       "link": "/pt-BR/p/poco-pad-m1-gray-256gb-8ram/1778861532381-yQqe8",
       "nome": "POCO PAD M1 GRAY 256GB 8RAM",
-      "preco": 1730,
+      "preco": 1800,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB04B6C98-26CA-4025-9100-C6F012C2D5B1.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1778861532381-yQqe8",
       "categoriaSousa": "tabletes"
     },
     {
-      "link": "/pt-BR/p/redmi-pad-2-gray-128gb-4ram/1757616018501-yQqe8",
-      "nome": "REDMI PAD 2 GRAY 128GB 4RAM",
-      "preco": 1095,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F17B4DFB5-561F-4D92-BBE1-7948857FD60C.jpg?alt=media",
+      "link": "/pt-BR/p/redmi-pad-2-gray-c-capa-256gb-8ram/1795545721127-yQqe8",
+      "nome": "REDMI PAD 2 GRAY C/CAPA 256GB 8RAM",
+      "preco": 1550,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB26950DF-3AE4-4A90-9903-98C1786F01D8.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1757616018501-yQqe8",
+      "id": "sousa-1795545721127-yQqe8",
       "categoriaSousa": "tabletes"
     },
     {
-      "link": "/pt-BR/p/redmi-pad-2-gray-256gb-8ram/1765634756541-yQqe8",
-      "nome": "REDMI PAD 2 GRAY 256GB 8RAM",
-      "preco": 1360,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F68D046DD-4B5B-4BBF-AE83-1F94CE5FC619.jpg?alt=media",
+      "link": "/pt-BR/p/redmi-pad-2-roxo-c-capa-256gb-8ram/1796751918135-yQqe8",
+      "nome": "REDMI PAD 2 ROXO C/CAPA 256GB 8RAM",
+      "preco": 1550,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB26950DF-3AE4-4A90-9903-98C1786F01D8.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1765634756541-yQqe8",
+      "id": "sousa-1796751918135-yQqe8",
       "categoriaSousa": "tabletes"
     },
     {
-      "link": "/pt-BR/p/redmi-pad-2-pro-grafite-256gb-8ram/1788532625984-yQqe8",
-      "nome": "REDMI PAD 2 PRO GRAFITE 256GB 8RAM",
-      "preco": 1730,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F508E9F62-0565-4ADA-8593-5F022998D01E.jpg?alt=media",
+      "link": "/pt-BR/p/redmi-pad-2-verde-c-capa-256gb-8ram/1796138949846-yQqe8",
+      "nome": "REDMI PAD 2 VERDE C/CAPA 256GB 8RAM",
+      "preco": 1550,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB26950DF-3AE4-4A90-9903-98C1786F01D8.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1788532625984-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
-      "link": "/pt-BR/p/redmi-pad-2-pro-roxo-256gb-8ram/1793978740202-yQqe8",
-      "nome": "REDMI PAD 2 PRO ROXO 256GB 8RAM",
-      "preco": 1730,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F508E9F62-0565-4ADA-8593-5F022998D01E.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1793978740202-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
-      "link": "/pt-BR/p/redmi-pad-2-roxo-128gb-4ram/1793978660520-yQqe8",
-      "nome": "REDMI PAD 2 ROXO 128GB 4RAM",
-      "preco": 1095,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F17B4DFB5-561F-4D92-BBE1-7948857FD60C.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1793978660520-yQqe8",
+      "id": "sousa-1796138949846-yQqe8",
       "categoriaSousa": "tabletes"
     },
     {
@@ -598,45 +706,45 @@
       "categoriaSousa": "tabletes"
     },
     {
+      "link": "/pt-BR/p/tab-honor-pad-x8a-gray-128gb-4ram-com-capa-tela-11/1795013177342-yQqe8",
+      "nome": "TAB.HONOR PAD X8a GRAY 128GB 4RAM COM CAPA TELA 11",
+      "preco": 1080,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDFEE0778-900B-49AD-9F9D-8C5010C7EA20.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795013177342-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
       "link": "/pt-BR/p/tab-poco-pad-c1-azul-128gb-6ram/1793113977220-yQqe8",
       "nome": "TAB.POCO PAD C1 AZUL 128GB 6RAM",
-      "preco": 1099,
+      "preco": 1120,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBF9917CD-710A-4EA0-BE72-9790A1E94EA8.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1793113977220-yQqe8",
       "categoriaSousa": "tabletes"
     },
     {
-      "link": "/pt-BR/p/tab-poco-pad-c1-gray-128gb-6ram/1793114100828-yQqe8",
-      "nome": "TAB.POCO PAD C1 GRAY 128GB 6RAM",
-      "preco": 1099,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FEDFE4D9B-A3C7-4522-8EE7-AB694558C82E.jpg?alt=media",
+      "link": "/pt-BR/p/amazfit-active-max/1772809277271-yQqe8",
+      "nome": "AMAZFIT ACTIVE MAX",
+      "preco": 830,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F524BEE28-2A2A-4047-945E-C3905FB27DE8.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1793114100828-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
-      "link": "/pt-BR/p/amazfit-active-2-premium-quadrado-square/1772809438913-yQqe8",
-      "nome": "AMAZFIT ACTIVE 2 PREMIUM QUADRADO (SQUARE)",
-      "preco": 580,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F9E3B3E1B-E4E6-4BE6-8CBA-9A7A8C8D2324.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1772809438913-yQqe8",
+      "id": "sousa-1772809277271-yQqe8",
       "categoriaSousa": "relogio"
     },
     {
-      "link": "/pt-BR/p/amazfit-bip-5-preto/1772205682301-yQqe8",
-      "nome": "AMAZFIT BIP 5 PRETO",
-      "preco": 310,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE6F28512-CCAC-4CD8-A1C6-E21DFAFFA41A.jpg?alt=media",
+      "link": "/pt-BR/p/amazfit-balance-3/1797010520579-yQqe8",
+      "nome": "AMAZFIT BALANCE 3",
+      "preco": 1600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F817E767B-771E-4148-88BF-1CD66B0423E8.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1772205682301-yQqe8",
+      "id": "sousa-1797010520579-yQqe8",
       "categoriaSousa": "relogio"
     },
     {
       "link": "/pt-BR/p/amazfit-bip-6-black/1792176419758-yQqe8",
       "nome": "AMAZFIT BIP 6 BLACK",
-      "preco": 530,
+      "preco": 540,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F1CA26241-AFC1-4A44-83EA-60F84E6B495A.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1792176419758-yQqe8",
@@ -654,19 +762,10 @@
     {
       "link": "/pt-BR/p/amazfit-bip-max-preto/1789141377826-yQqe8",
       "nome": "AMAZFIT BIP MAX PRETO",
-      "preco": 500,
+      "preco": 530,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F4B791640-2EC5-4A41-BA69-69B0A1079921.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1789141377826-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
-      "link": "/pt-BR/p/amazfit-bip-max-silver/1789141416048-yQqe8",
-      "nome": "AMAZFIT BIP MAX SILVER",
-      "preco": 525,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F4B791640-2EC5-4A41-BA69-69B0A1079921.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1789141416048-yQqe8",
       "categoriaSousa": "relogio"
     },
     {
@@ -679,48 +778,21 @@
       "categoriaSousa": "relogio"
     },
     {
-      "link": "/pt-BR/p/amazfit-gts4-mini-new/1781878192028-yQqe8",
-      "nome": "AMAZFIT GTS4 MINI New",
-      "preco": 450,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FD6460156-EC07-43AA-8012-85BE880D16CB.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1781878192028-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
       "link": "/pt-BR/p/amazfit-t-rex-3-preto-48mm/1777400070513-yQqe8",
       "nome": "AMAZFIT T-REX 3 PRETO 48mm",
-      "preco": 1080,
+      "preco": 1150,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F4BAEBE1D-E148-46EC-89A5-055C92A00009.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1777400070513-yQqe8",
       "categoriaSousa": "relogio"
     },
     {
-      "link": "/pt-BR/p/amazfit-t-rex-3-pro-48mm/1772809202925-yQqe8",
-      "nome": "AMAZFIT T-REX 3 PRO 48mm",
-      "preco": 1600,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB0710B4A-BC37-472D-B154-D35D77252A82.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1772809202925-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
       "link": "/pt-BR/p/amazfit-t-rex-pro-3-gold-48mm/1777399932402-yQqe8",
       "nome": "AMAZFIT T-REX PRO 3 GOLD 48mm",
-      "preco": 1600,
+      "preco": 1700,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F58F78951-6C78-44CC-906B-BD973DEA3720.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1777399932402-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
-      "link": "/pt-BR/p/haylou-iron-neo-preto/1757688496694-yQqe8",
-      "nome": "HAYLOU IRON NEO PRETO",
-      "preco": 100,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FA4C0E3E0-3833-49A1-A729-C2DD8A2FFD56.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1757688496694-yQqe8",
       "categoriaSousa": "relogio"
     },
     {
@@ -735,28 +807,37 @@
     {
       "link": "/pt-BR/p/haylou-solar-5-preto-c-2-pulseiras/1769006964524-yQqe8",
       "nome": "HAYLOU SOLAR 5 PRETO C/2 PULSEIRAS",
-      "preco": 225,
+      "preco": 240,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE26E7F2F-48B8-4120-99EF-AD35DDE67612.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1769006964524-yQqe8",
       "categoriaSousa": "relogio"
     },
     {
+      "link": "/pt-BR/p/haylou-solar-lite-2-preto/1742936334049-yQqe8",
+      "nome": "HAYLOU SOLAR LITE 2 PRETO",
+      "preco": 145,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB0EA2667-0E7D-4A2B-8DB8-579C5B781E92.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1742936334049-yQqe8",
+      "categoriaSousa": "relogio"
+    },
+    {
       "link": "/pt-BR/p/haylou-solar-neo-preto/1729022526335-yQqe8",
       "nome": "HAYLOU SOLAR NEO PRETO",
-      "preco": 115,
+      "preco": 125,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F7EFF4F66-9C1B-41B7-892F-C5BF0F160EF0.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1729022526335-yQqe8",
       "categoriaSousa": "relogio"
     },
     {
-      "link": "/pt-BR/p/haylou-solar-pro-verde/1723494410115-yQqe8",
-      "nome": "HAYLOU SOLAR PRO VERDE",
-      "preco": 100,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F845C4D6A-1196-46EC-98AA-F7BF972653C7.jpg?alt=media",
+      "link": "/pt-BR/p/haylou-solar-ultra-preto/1770386302523-yQqe8",
+      "nome": "HAYLOU SOLAR ULTRA PRETO",
+      "preco": 300,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F0B205418-AE71-4AA7-A86A-C4269E02DCCB.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1723494410115-yQqe8",
+      "id": "sousa-1770386302523-yQqe8",
       "categoriaSousa": "relogio"
     },
     {
@@ -769,39 +850,12 @@
       "categoriaSousa": "relogio"
     },
     {
-      "link": "/pt-BR/p/haylou-watch-3-1atm-preto/1786195687658-yQqe8",
-      "nome": "HAYLOU WATCH 3 1ATM PRETO",
-      "preco": 145,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE09E7736-AD2E-4DFC-A12B-1EA0DC40E572.jpg?alt=media",
+      "link": "/pt-BR/p/mibro-lite-3-pro-khaki-rose-gold/1795791070579-yQqe8",
+      "nome": "MIBRO LITE 3 PRO KHAKI ROSE GOLD",
+      "preco": 250,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F7CED6750-6706-45B9-B6EE-9B89F17DE829.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1786195687658-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
-      "link": "/pt-BR/p/haylou-watch-4-c-gps-preto/1756901522137-yQqe8",
-      "nome": "HAYLOU WATCH 4 C/GPS PRETO",
-      "preco": 140,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FEPu7hXaelQE0fcHj1qoqzw%3D%3D.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1756901522137-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
-      "link": "/pt-BR/p/haylou-watch-4s-com-gps-preto/1757092720983-yQqe8",
-      "nome": "HAYLOU WATCH 4S COM GPS PRETO",
-      "preco": 205,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FF49DCED9-6A1C-41CA-BC4D-A0638BD9D90A.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1757092720983-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
-      "link": "/pt-BR/p/realme-watch-5-prata/1786563188031-yQqe8",
-      "nome": "Realme Watch 5 Prata",
-      "preco": 300,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F2D842C10-9D81-4CEF-BE55-9912341F84C1.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1786563188031-yQqe8",
+      "id": "sousa-1795791070579-yQqe8",
       "categoriaSousa": "relogio"
     },
     {
@@ -814,57 +868,120 @@
       "categoriaSousa": "relogio"
     },
     {
-      "link": "/pt-BR/p/redmi-watch-5-lite-preto/1728068893140-yQqe8",
-      "nome": "REDMI WATCH 5 LITE PRETO",
-      "preco": 260,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F733C4C9D-DE81-4C62-8577-00B1075FD0A8.jpg?alt=media",
+      "link": "/pt-BR/p/redmi-watch-5-preto/1770127079567-yQqe8",
+      "nome": "REDMI WATCH 5 PRETO",
+      "preco": 460,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F45364402-3358-44BD-B2B6-84F4A889149A.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1728068893140-yQqe8",
+      "id": "sousa-1770127079567-yQqe8",
       "categoriaSousa": "relogio"
     },
     {
       "link": "/pt-BR/p/redmi-watch-6-lite/1787759064308-yQqe8",
       "nome": "REDMI WATCH 6 LITE",
-      "preco": 370,
+      "preco": 350,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBC644D42-6DE0-4B5E-917E-650272183A13.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1787759064308-yQqe8",
       "categoriaSousa": "relogio"
     },
     {
-      "link": "/pt-BR/p/jbl-boombox-4-preta/1767798485755-yQqe8",
-      "nome": "JBL BOOMBOX 4 PRETA",
-      "preco": 2150,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FECB51A11-072F-4544-AB5B-5C18999FF4AE.jpg?alt=media",
+      "link": "/pt-BR/p/smart-band-11-active-rosa/1787237347086-yQqe8",
+      "nome": "Smart Band 11 active rosa",
+      "preco": 160,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F5D520ED3-AC92-4215-A0C2-751DCD5D105F.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1767798485755-yQqe8",
-      "categoriaSousa": "jbl"
+      "id": "sousa-1787237347086-yQqe8",
+      "categoriaSousa": "relogio"
     },
     {
-      "link": "/pt-BR/p/jbl-fone-c50hi-preto-c-fio-p2/1793543489459-yQqe8",
-      "nome": "Jbl FONE C50HI PRETO C/FIO P2",
-      "preco": 45,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FA5241B59-886F-4731-BD85-C6E54C1DDD00.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1793543489459-yQqe8",
-      "categoriaSousa": "jbl"
-    },
-    {
-      "link": "/pt-BR/p/jbl-go5-camuflada/1773406437556-yQqe8",
-      "nome": "JBL GO5 CAMUFLADA",
+      "link": "/pt-BR/p/xiaomi-smart-band-10-silver/1796138767389-yQqe8",
+      "nome": "XIAOMI SMART BAND 10 SILVER",
       "preco": 230,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F1924B771-859E-4FC6-8AEA-EB85F7338176.jpg?alt=media",
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FD4771F2C-3075-4B2C-9F73-A79AB49C7C23.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1773406437556-yQqe8",
+      "id": "sousa-1796138767389-yQqe8",
+      "categoriaSousa": "relogio"
+    },
+    {
+      "link": "/pt-BR/p/xiaomi-smart-band-9-active-preta/1770129718932-yQqe8",
+      "nome": "XIAOMI SMART BAND 9 ACTIVE PRETA",
+      "preco": 140,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F3438291C-F2C5-412A-8361-EE999E01A6C4.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1770129718932-yQqe8",
+      "categoriaSousa": "relogio"
+    },
+    {
+      "link": "/pt-BR/p/case-gaveta-ssd-nvme/1785864842873-yQqe8",
+      "nome": "Case gaveta ssd nvme",
+      "preco": 48,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDE261490-2583-4D6D-942A-F36F22DB2C7A.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1785864842873-yQqe8",
+      "categoriaSousa": "ssd"
+    },
+    {
+      "link": "/pt-BR/p/case-hd-sataiii/1785864773484-yQqe8",
+      "nome": "Case hd sataIII",
+      "preco": 20,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FEBE2CF77-711F-449A-A265-F31000A8CC65.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1785864773484-yQqe8",
+      "categoriaSousa": "ssd"
+    },
+    {
+      "link": "/pt-BR/p/jbl-go5-amarelo/1796139213793-yQqe8",
+      "nome": "JBL GO5 AMARELO",
+      "preco": 240,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FD0EFB309-67FD-4A41-9BF8-6A1FAC3FDE14.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1796139213793-yQqe8",
       "categoriaSousa": "jbl"
     },
     {
-      "link": "/pt-BR/p/jbl-quantum-100-m2-novo/1728497442778-yQqe8",
+      "link": "/pt-BR/p/jbl-go5-vermelha/1783086698902-yQqe8",
+      "nome": "JBL GO5 VERMELHA",
+      "preco": 240,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F16CD955A-287C-4E05-A516-A87CE64239B9.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1783086698902-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
+      "link": "/pt-BR/p/jbl-quantum-100-m2/1728497442778-yQqe8",
       "nome": "JBL QUANTUM 100 M2",
-      "preco": 130,
+      "preco": 140,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F24A84DC1-BEEF-4416-A7CF-FD3C5E603BCD.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1728497442778-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
+      "link": "/pt-BR/p/jbl-quantum-100-m2-rosa/1794666291370-yQqe8",
+      "nome": "JBL QUANTUM 100 M2 ROSA",
+      "preco": 140,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FD832692A-C194-4D9B-AE02-8266E0629BB6.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1794666291370-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
+      "link": "/pt-BR/p/jbl-tune-530bt-branco/1726427410013-yQqe8",
+      "nome": "JBL TUNE 530BT BRANCO",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F0A4439C9-E959-477D-A730-56E7FF2CBEDD.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1726427410013-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
+      "link": "/pt-BR/p/jbl-tune-530bt-lavanda/1772206114103-yQqe8",
+      "nome": "JBL TUNE 530BT LAVANDA",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FC46D35B3-2BCD-40B3-A20B-80D22ED12BA1.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1772206114103-yQqe8",
       "categoriaSousa": "jbl"
     },
     {
@@ -886,12 +1003,48 @@
       "categoriaSousa": "jbl"
     },
     {
+      "link": "/pt-BR/p/memoria-128gb-micro-sandisk-ultra/1775831064751-yQqe8",
+      "nome": "MEMÓRIA 128GB MICRO SANDISK ULTRA",
+      "preco": 120,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F400DD8CA-BB87-4FA3-8370-D6CE5AA5A25E.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1775831064751-yQqe8",
+      "categoriaSousa": "memorias"
+    },
+    {
       "link": "/pt-BR/p/memoria-16gb-micro-sandisk-ultra/1791300741165-yQqe8",
       "nome": "MEMÓRIA 16GB MICRO SANDISK ULTRA",
       "preco": 58,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FF6TDjx7s6XTWvlafZeQe1Q%3D%3D.jpg?alt=media",
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE95BEC9B-A2A4-401B-AD8A-5D2CD38B9E8E.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1791300741165-yQqe8",
+      "categoriaSousa": "memorias"
+    },
+    {
+      "link": "/pt-BR/p/memoria-256gb-micro-sd-sandisk-ultra/1775831217110-yQqe8",
+      "nome": "MEMÓRIA 256GB MICRO SD SANDISK ULTRA",
+      "preco": 240,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F5AA60ED4-3CCF-43B5-97A2-5961397271DB.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1775831217110-yQqe8",
+      "categoriaSousa": "memorias"
+    },
+    {
+      "link": "/pt-BR/p/memoria-32gb-micro-sandisk-ultra/1729275149803-yQqe8",
+      "nome": "MEMÓRIA 32GB MICRO SANDISK ULTRA",
+      "preco": 66,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FF6TDjx7s6XTWvlafZeQe1Q%3D%3D.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1729275149803-yQqe8",
+      "categoriaSousa": "memorias"
+    },
+    {
+      "link": "/pt-BR/p/memoria-64gb-micro-sd-sandisk-ultra/1775830922132-yQqe8",
+      "nome": "MEMÓRIA 64GB MICRO SD SANDISK ULTRA",
+      "preco": 85,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F7C463F12-0AB9-4011-9257-044349309AA4.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1775830922132-yQqe8",
       "categoriaSousa": "memorias"
     },
     {
@@ -906,7 +1059,7 @@
     {
       "link": "/pt-BR/p/aparador-one-blade-philips/1774362362914-yQqe8",
       "nome": "APARADOR ONE BLADE PHILIPS",
-      "preco": 150,
+      "preco": 155,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBC803D62-C94E-4038-A0A0-C698A8AF5D20.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1774362362914-yQqe8",
@@ -922,12 +1075,39 @@
       "categoriaSousa": "aparador-de-pelos"
     },
     {
-      "link": "/pt-BR/p/refil-oneblade-1-unidade-cx/1785867142481-yQqe8",
-      "nome": "Refil oneblade 1 unidade cx",
-      "preco": 70,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDE042E2B-0768-49CB-95E4-1691EC09486B.jpg?alt=media",
+      "link": "/pt-BR/p/aparador-philips-7in1/1785852435144-yQqe8",
+      "nome": "APARADOR PHILIPS 7in1",
+      "preco": 180,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F54EBFDDF-8FEF-4DC2-AF66-D87E744B9F66.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1785867142481-yQqe8",
+      "id": "sousa-1785852435144-yQqe8",
+      "categoriaSousa": "aparador-de-pelos"
+    },
+    {
+      "link": "/pt-BR/p/aparador-philips-9in1/1795018789909-yQqe8",
+      "nome": "APARADOR PHILIPS 9in1",
+      "preco": 195,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE084E803-5242-4385-9275-C83B28FDFEEF.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795018789909-yQqe8",
+      "categoriaSousa": "aparador-de-pelos"
+    },
+    {
+      "link": "/pt-BR/p/barbeador-philips-series-1000/1785862146934-yQqe8",
+      "nome": "Barbeador Philips séries 1000",
+      "preco": 240,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FA1FFA3B9-3D61-43E1-8E21-B6DDC0389FDF.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1785862146934-yQqe8",
+      "categoriaSousa": "aparador-de-pelos"
+    },
+    {
+      "link": "/pt-BR/p/barbeador-philips-series-2000/1785862071819-yQqe8",
+      "nome": "Barbeador Philips séries 2000",
+      "preco": 260,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FCDA55734-5C75-433F-BA85-AA8C0D7DFDB3.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1785862071819-yQqe8",
       "categoriaSousa": "aparador-de-pelos"
     },
     {
@@ -938,6 +1118,15 @@
       "esgotado": false,
       "id": "sousa-1785867213072-yQqe8",
       "categoriaSousa": "aparador-de-pelos"
+    },
+    {
+      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
+      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795789164687-yQqe8",
+      "categoriaSousa": "repetidor-wifi"
     },
     {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
@@ -965,6 +1154,15 @@
       "esgotado": false,
       "id": "sousa-1776779344151-yQqe8",
       "categoriaSousa": "rastreador"
+    },
+    {
+      "link": "/pt-BR/p/balanca-xiaomi-s400/1795789326166-yQqe8",
+      "nome": "BALANÇA XIAOMI S400",
+      "preco": 219,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F88EAA0CF-CBF8-4E67-B95A-6A41EF762759.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795789326166-yQqe8",
+      "categoriaSousa": "m"
     }
   ]
 }
