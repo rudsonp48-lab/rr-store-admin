@@ -128,20 +128,39 @@ export function parseAppleWhatsAppList(text: string): ParsedAppleItem[] {
       continue;
     }
 
-    if (rawLine.includes(':') || /[\d]{2,}/.test(rawLine)) {
+    if (rawLine.includes(':') || rawLine.includes(';') || /[\d]{2,}/.test(rawLine)) {
       let color = 'Padrão';
       let priceStr = '';
-      if (rawLine.includes(':')) {
-        const parts = rawLine.split(':');
+      if (rawLine.includes(':') || rawLine.includes(';')) {
+        const sep = rawLine.includes(':') ? ':' : ';';
+        const parts = rawLine.split(sep);
         color = parts[0]
           .replace(/[^a-zA-ZáàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]/g, '')
           .trim();
-        priceStr = parts.slice(1).join(':').replace(/🇺🇸|🇧🇷|💯/g, '').trim();
+        priceStr = parts.slice(1).join(sep).replace(/🇺🇸|🇧🇷|💯/g, '').trim();
       } else {
-        priceStr = rawLine
+        const cleanedLine = rawLine
           .replace(/^[▪■▫•\-\*\:]+/g, '')
           .replace(/🇺🇸|🇧🇷|💯/g, '')
           .trim();
+        const textBeforePrice = cleanedLine.match(
+          /^([^0-9]+?)\s+(\d{1,3}(?:[.\s]\d{3})+(?:,\d{2})?|\d+(?:[.,]\d{2})?)$/
+        );
+        if (textBeforePrice) {
+          const rawColorPart = textBeforePrice[1]
+            .replace(/[^a-zA-ZáàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]/g, '')
+            .trim();
+          if (rawColorPart) {
+            color = rawColorPart;
+          } else if (cleanedLine.includes('🖤') || cleanedLine.includes('⚫')) {
+            color = 'Preto';
+          } else if (cleanedLine.includes('🤍')) {
+            color = 'Silver';
+          }
+          priceStr = textBeforePrice[2].trim();
+        } else {
+          priceStr = cleanedLine;
+        }
       }
       const price = cleanPriceNumber(priceStr);
       if (price !== null && price > 0) {

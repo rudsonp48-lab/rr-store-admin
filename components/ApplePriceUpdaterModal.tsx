@@ -32,264 +32,181 @@ interface Props {
   publish: (next: Product[], okMsg?: string) => Promise<boolean>;
 }
 
-export const INITIAL_APPLE_LIST_SAMPLE = `*🩵*Numero RR-MOBILE: RR MOBILE: Provérbios 3:5-6: "Confia no Senhor de todo o teu coração, e não te animes no teu próprio entendimento. Reconhece-o em todos os teus caminhos, e ele te endireitará.*
-Terca-Feira  Chama Minha Joia 💍 10/11/26*📢
+export const INITIAL_APPLE_LIST_SAMPLE = `*🩵Numero RR-MOBILE: RR MOBILE: Provérbios 3:5-6: "Confia no Senhor de todo o teu coração, e não te animes no teu próprio entendimento. Reconhece-o em todos os teus caminhos, e ele te endireitará. Quarta-Feira black- Chama Minha Joia 💍 16/12/26* 📢
 
 Verifique até o final
 
 📱 iPhone 18  Duo 256gb (americano 🇺🇸)💯 prazo, no pix sem fiado 
 
-🤍Silver: 14.599
-🖤Preto: 14.599
+🖤Preto: 15.350
 
-📱 iPhone 18  Duo 512gb (americano 🇺🇸)💯 prazo, no pix sem fiado 
+📱 iPhone 18  pro 256gb (americano 🇺🇸)💯 prazo, no pix sem fiado 
 
-🤍Silver: 15.599
-
-
-📱 iPhone 17  pro max 512 (americano 🇺🇸)💯 prazo, no pix sem fiado 
-
-🤍Silver: 8.850
-
-📱 iPhone 18 pro 256gb (americano 🇺🇸)💯 prazo, no pix sem fiado 
-
-🩷 Bordo: 7.899
+💙 Azul: 8.550
+💜Bordo:8.599
 
 
 📱 iPhone 18  pro max 256gb (americano 🇺🇸)💯 prazo, no pix sem fiado 
 
-💜 Bordô: 9.099
-💙 Azul: 9.099
-🖤 Preto:8.950
-🤍 Silver:8.700
+💜 Bordô: 9.200
+💙 Azul: 9 099
+🖤Preto: 8.899
 
 📱 iPhone 18 pro 512gb (americano 🇺🇸)💯 prazo, no pix sem fiado 
 
-🩷 Bordo: 9.700
+🩷 Bordo: 9.950
 
 📱 iPhone 18  pro  Max 512gb (americano 🇺🇸)💯 prazo, no pix sem fiado 
 
-🩷 Bordo: 10.900
-
-⌚️Apple watch S11 42 mm
-
-🩷Rose Gold: 2.300
-
+🩷 Bordo: 10.699
+💙 Azul: 10.499
+🖤 Preto: 10.499
 
 ⌚️Apple watch S12 42 mm
 
-🖤 Preto: 2.950
-🩶 Gray: 2.950
-🩷RoseGold: 2.950
+🧡 Linght Gold; 2.999
+🖤Preto: 2.950
+🩶Gray: 2.950
+🧡 Dark Bonze: 2.950
 
 ⌚️Apple watch S12 46 mm
 
-🖤  Preto: 3.150
-🧡 Gold: 3150
-
-⌚️Apple watch SE 3 40mm
-
-🖤Preto: 1.650
-💛Starlight:1.850
+🧡 Dark Bonze: 3.150
+🖤 Preto: 3.200
 
 ⌚️Apple watch SE 3 44mm
 
-🖤Midnight: 1.999
-
-⌚️Apple watch SE 2 44mm
-
-🖤Midnight: 1.550
-
-⌚️Apple watch Ultra 3 49mm Black
-
-🖤pulseira tecido: 4.650
-
-—————————————
-—————————————
+🖤 Midinight: 1.950
+💛 Starlight: 1.950
 
 💍JOIAS APLLE
 
 💎 MacBook Neo 8gb  256gb T13
 
-
-💙Azul: 5.299
-
-💎 MacBook Neo 8gb  512gb T13
-
-🤍Silver: 5.950
-🩷Rosa: 6.099
+💙Azul: 5.550
+🩷Rosa: 5.550
 
 💎 MacBook Air M5 16gb  512gb T13
 
-🖤 Midinight: 8.200
-💙Sky Blue: 8.200
-🤍Silver: 8.200
+💙Sky Blue: 8.500
+🤍Silver: 8.500
 
-——————————————
+💎 MacBook Air M5 16gb  512gb T15
 
-——————————————————————————
+🖤  9.850
 
-💍JOIAS APLLE
+💎 Mac Mini M6 16gb 256gb
 
-💎 Magic Keyboard 11” Ipad pro M5
+🤍Branco: 6.299
 
-🖤 Space gray: 2750
-
-💎 Magic Keyboard 13” Ipad pro M5
-        zerou no estoque 
+💎 Magic Keyboard 13” Ipad Air M3/M4
+🖤 Preta: 2.950
 
 💎 Magic Keyboard 11" Ipad Air M3/M4 
-
 🖤 Preta: 2.650
 
 💎 iPad Pro M5 T13  256gb WIFI
-
-🖤Preto: 8.950
-🤍Branco: 8.900
+🖤Preto: 9.650
 
 💎 iPad Pro M5 T11  256gb 
-
-⚫ space black: 7.900
-
-💎 iPad Pro M5 T11  512gb 
-
-⚫ space black: 8.850
+⚫ space black: 8.300
 
 💎 iPad Air M4 T11 128gb
-
-💙Azul: 4.900
+💙Azul: 5.399
+🩶Space Gray 5.399
+💜Roxo: 5.399
 
 💎 iPad Air M4 T13 128gb
-
-🩶 Space Gray: 6.150
-
-💎 iPad Air M4 T13 256gb
-
-🩶 Space Gray: 6.950
+🩶 Space Gray: 6.550
 
 💎 iPad 11 128gb sem menos 
-
-💙Azul: 2.900
-🤍Silver: 2.900
-🩷Rosa: 2.900
+💙Azul: 3.200
+🤍Silver: 3.250
 
 💎 iPad 11 256gb sem menos 
-
 🤍Silver: zerou no estoque
 
-💎 iPad mini 7 (A17PRO) 256gb
-
-🩶SpaceGray: 4.499
-
-💎 iPad mini 7 (A17PRO) 128gb WIFI+CELULAR
-
-🩶SpaceGray: 4.950
-
-——————————————————————————
+💎 iPad mini 8 128gb (A20 Pro) WI-FI sem menos 
+💛 Starlight Standard glass: 5.799
 
 💍 JOIAS APLLE  ACESSORIOS
 
 🖱️ Magic Mouse 3 USB-C
-
 🤍 Branco: 700
-🖤Preto: 780
+🖤Preto: 700
 
 🖋️ Apple Pencil 1 USB-C
-
 🤍 650
 
 🖋️ Apple Pencil pro
-
-▫️799
+▫️ZEROU
 
 🖱️ Teclado Numérico with Touch ID
-
 🤍Branco: 1.650
 🖤 Preto: 1750
 
+🖱️ Teclado Magic Keyboard
+🤍Branco: 1.150
 
 🖱️ Teclado with Touch ID
-
 🤍zerou
 
-🖱️ Magic Trackpad 
-
-🤍 Branco : 999
-
 🎧 AirPods Max 2 (CHIP H2)
-
-💜Roxo: 3.499
+🖤 Midinight: 3.799
+💛 Starlight: 3.799
 
 🎧 AirPods 4 C/ cancelamento
-
-▫️1.280
+1050
 
 🎧 AirPods 4 Regular
-
 ▫️830
 
 🎧 AirPods 5 C/ cancelamento
-
-▫️1.450
+▫️1.250
 
 🎧 AirPods 5 Regular
-
-▫️1.280
+▫️1.100
 
 🎧 AirPods pro 3
-
-▫️1.450
+▫️1.499
 
 🎧 AirTag Pack 4 modelo 1
-
 ▫️630
 
 🎧 AirTag Pack 4 modelo 2
-
 ▫️780
 
 🎧AirTag 2 unidade
-
 ▫️250 
 
 💎 Fonte p/ Macbook USB-C 97W ( 1 ano de garantia)
-
 ■ 199
 
 💎 Fonte Original USB-C 35w
-
 ■ 150
 
 💎 Fonte Original USB-C 20w
-
 ▫️75.00 
 
 💎 Cabo Original Lighting 1m
-
-▫️zerou no estoque
+▫️75
 
 💎 Cabo Original USB-C 1m
-
-Zerou
+▫️75
 
 💎 Cabo Original Lighting 2m
-
 ▫️100.00
 
 💎 Cabo Original USB-C 240W 2m
-
 ▫️130
 
 💎 Cabo USB-C Original Retirado
-
-▫️100
+▫️75
 
 💎 Magsafe Charger USB-C Original4 (carregador indução)
-
 ■150
 
 💎 Cabo watch Original 
-
 ■185`;
 
 type FilterTab = 'todos' | 'alterados' | 'zerados' | 'sem_match' | 'fora_lista';
@@ -597,7 +514,7 @@ export default function ApplePriceUpdaterModal({
                     onClick={() => setListText(INITIAL_APPLE_LIST_SAMPLE)}
                     className="text-[11px] text-emerald-400 hover:underline flex items-center gap-1"
                   >
-                    <RotateCcw size={12} /> Carregar Lista Atualizada (10/11/26)
+                    <RotateCcw size={12} /> Carregar Lista Atualizada (16/12/26)
                   </button>
                 </div>
 

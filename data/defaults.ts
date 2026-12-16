@@ -564,15 +564,15 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5589484/0_3e3c8c63-c3d1-47a2-b37f-291ef6712cfe.jpeg.jpg?v=639250133058300000",
       "descricao": "Revolução Apple na RR-MOBILE: iPhone Duo 256GB na cor Silver Prateado (Versão Americana 🇺🇸 com tecnologia eSIM). O primeiro iPhone dobrável da Apple com ampla tela interna Super Retina XDR de 7,6 polegadas e tela externa de 5,4\", chip Apple A20 Pro com 12GB RAM, Apple Intelligence completa e câmera dupla Fusion de 48MP. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 5
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip18duo-256-preto",
       "nome": "iPhone Duo 256GB (Americano 🇺🇸) - Preto",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 14599,
-      "precoDe": 16789,
-      "precoPor": 14599,
+      "precoCusto": 15350,
+      "precoDe": 17653,
+      "precoPor": 15350,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5,
       "avaliacoesCount": 92,
@@ -594,7 +594,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5589484/0_3e3c8c63-c3d1-47a2-b37f-291ef6712cfe.jpeg.jpg?v=639250133058300000",
       "descricao": "O ápice da tecnologia Apple na RR-MOBILE: iPhone Duo 512GB Silver Prateado (Modelo Americano 🇺🇸 com eSIM). Capacidade massiva de 512GB com 12GB RAM, tela dobrável Super Retina XDR de 7,6\" e Apple Intelligence. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Não aceitamos devolução após retirada da loja.",
-      "estoque": 4
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip18duo-512-preto",
@@ -609,22 +609,22 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5589492/0_ba5a095d-9bc3-413e-9cb8-0d4edd4a141d.jpeg.jpg?v=639250133367470000",
       "descricao": "O ápice da tecnologia Apple na RR-MOBILE: iPhone Duo 512GB Preto / Céu-Noturno (Modelo Americano 🇺🇸 com eSIM). Capacidade massiva de 512GB com 12GB RAM, tela dobrável Super Retina XDR de 7,6\" e Apple Intelligence. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Não aceitamos devolução após retirada da loja.",
-      "estoque": 4
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip18pro-256-bordo",
       "nome": "iPhone 18 Pro 256GB (Americano 🇺🇸) - Bordô",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 7899,
-      "precoDe": 9084,
-      "precoPor": 7899,
+      "precoCusto": 8599,
+      "precoDe": 9889,
+      "precoPor": 8599,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5,
       "avaliacoesCount": 84,
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5582858/17892139689370.jpg?v=639248115986770000",
       "descricao": "Lançamento Pro na RR-MOBILE: iPhone 18 Pro 256GB na deslumbrante cor Bordô (Versão Americana 🇺🇸). Tela Super Retina XDR de 6,3 polegadas 120Hz com ProMotion, chip Pro com Neural Engine avançado, câmera Fusion 48MP e acabamento em titânio aeroespacial. | Pagamento: 100% no PIX ou Dinheiro (sem fiado).",
-      "estoque": 6
+      "estoque": 5
   },
   {
       "id": "rr-apple-ip18pro-256-preto",
@@ -639,7 +639,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5582837/17892127643237.jpg?v=639248115014300000",
       "descricao": "Lançamento Pro na RR-MOBILE: iPhone 18 Pro 256GB na cor Preto Titânio (Versão Americana 🇺🇸). Tela Super Retina XDR de 6,3 polegadas 120Hz com ProMotion, chip A20 Pro, câmera Fusion 48MP e acabamento em titânio aeroespacial. | Pagamento: 100% no PIX ou Dinheiro (sem fiado).",
-      "estoque": 5
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip18pro-256-silver",
@@ -654,15 +654,15 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5582836/17892136072967.jpg?v=639248115014300000",
       "descricao": "Lançamento Pro na RR-MOBILE: iPhone 18 Pro 256GB na cor Silver Prateado (Versão Americana 🇺🇸). Tela Super Retina XDR de 6,3 polegadas 120Hz com ProMotion, chip A20 Pro, câmera Fusion 48MP e acabamento em titânio aeroespacial. | Pagamento: 100% no PIX ou Dinheiro (sem fiado).",
-      "estoque": 5
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip18pro-256-azul",
       "nome": "iPhone 18 Pro 256GB (Americano 🇺🇸) - Azul",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 7899,
-      "precoDe": 9084,
-      "precoPor": 7899,
+      "precoCusto": 8550,
+      "precoDe": 9833,
+      "precoPor": 8550,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5,
       "avaliacoesCount": 76,
@@ -675,16 +675,16 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "id": "rr-apple-ip18pm-256-bordo",
       "nome": "iPhone 18 Pro Max 256GB (Americano 🇺🇸) - Bordô",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 9099,
-      "precoDe": 10464,
-      "precoPor": 9099,
+      "precoCusto": 9200,
+      "precoDe": 10580,
+      "precoPor": 9200,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5.0,
       "avaliacoesCount": 70,
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5582713/17892122194563.jpg?v=639271508292970000",
       "descricao": "Lançamento absoluto na RR-MOBILE: iPhone 18 Pro Max 256GB (Americano 🇺🇸) na exclusiva cor Bordô. O ápice de desempenho da Apple com tela ProMotion de 6,9 polegadas com bordas ultrafinas, chip de nova geração com Apple Intelligence avançada, sistema triplo de câmeras de 48MP com teleobjetiva periscópica e máxima autonomia de bateria. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 4
+      "estoque": 5
   },
   {
       "id": "rr-apple-ip18pm-256-azul",
@@ -699,15 +699,15 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5582728/17892125584464.jpg?v=639263676632800000",
       "descricao": "Lançamento na RR-MOBILE: iPhone 18 Pro Max 256GB (Americano 🇺🇸) na sofisticada cor Azul Glacial. Design em titânio de grau aeroespacial, tela Super Retina XDR de 6,9\", conectividade 5G e Wi-Fi 7, câmeras profissionais de 48MP em todas as lentes traseiras e gravação ProRes em 4K. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 4
+      "estoque": 5
   },
   {
       "id": "rr-apple-ip18pm-256-preto",
       "nome": "iPhone 18 Pro Max 256GB (Americano 🇺🇸) - Preto",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 8950,
-      "precoDe": 10293,
-      "precoPor": 8950,
+      "precoCusto": 8899,
+      "precoDe": 10234,
+      "precoPor": 8899,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5,
       "avaliacoesCount": 79,
@@ -729,21 +729,51 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Oferta Flash",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5582702/17892121899730.jpg?v=639248107988200000",
       "descricao": "Lançamento na RR-MOBILE: iPhone 18 Pro Max 256GB na cor Silver Prateado (Americano 🇺🇸). Tela Super Retina XDR de 6,9\" ProMotion 120Hz, estrutura em titânio, câmera tripla de 48MP e bateria para o dia todo. | Pagamento: 100% no PIX ou Dinheiro (sem fiado).",
-      "estoque": 6
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip18pm-512-bordo",
       "nome": "iPhone 18 Pro Max 512GB (Americano 🇺🇸) - Bordô",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 10900,
-      "precoDe": 12535,
-      "precoPor": 10900,
+      "precoCusto": 10699,
+      "precoDe": 12304,
+      "precoPor": 10699,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5,
       "avaliacoesCount": 95,
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5582713/17892122194563.jpg?v=639271508292970000",
       "descricao": "O topo da linha iPhone 18 Pro Max com 512GB na nobre cor Bordô (Americano 🇺🇸). Capacidade premium, tela ProMotion 6,9\", chip Pro, câmera periscópica 48MP e acabamento em titânio aeroespacial. | Pagamento: 100% no PIX ou Dinheiro (sem fiado).",
+      "estoque": 4
+  },
+  {
+      "id": "rr-apple-ip18pm-512-azul",
+      "nome": "iPhone 18 Pro Max 512GB (Americano 🇺🇸) - Azul",
+      "categoria": "Eletrônicos & Smartphones",
+      "precoCusto": 10499,
+      "precoDe": 12074,
+      "precoPor": 10499,
+      "maxParcelasSemJuros": 12,
+      "avaliacao": 5,
+      "avaliacoesCount": 89,
+      "tag": "Novidade",
+      "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5582728/17892125584464.jpg?v=639263676632800000",
+      "descricao": "O topo da linha iPhone 18 Pro Max com 512GB na sofisticada cor Azul Glacial (Americano 🇺🇸). Capacidade de 512GB, tela ProMotion 6,9\", chip A20 Pro, câmera periscópica 48MP e acabamento em titânio aeroespacial. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
+      "estoque": 4
+  },
+  {
+      "id": "rr-apple-ip18pm-512-preto",
+      "nome": "iPhone 18 Pro Max 512GB (Americano 🇺🇸) - Preto",
+      "categoria": "Eletrônicos & Smartphones",
+      "precoCusto": 10499,
+      "precoDe": 12074,
+      "precoPor": 10499,
+      "maxParcelasSemJuros": 12,
+      "avaliacao": 5,
+      "avaliacoesCount": 86,
+      "tag": "Novidade",
+      "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5582771/17892121636785.jpg?v=639248108016600000",
+      "descricao": "O topo da linha iPhone 18 Pro Max com 512GB na cor Preto Titânio (Americano 🇺🇸). Capacidade de 512GB, tela ProMotion 6,9\", chip A20 Pro, câmera periscópica 48MP e acabamento em titânio aeroespacial. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
       "estoque": 4
   },
   {
@@ -795,24 +825,24 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "id": "rr-apple-macbook-air-m5-512-skyblue",
       "nome": "MacBook Air M5 13\" 16GB RAM 512GB SSD - Sky Blue",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 8200,
-      "precoDe": 9430,
-      "precoPor": 8200,
+      "precoCusto": 8500,
+      "precoDe": 9775,
+      "precoPor": 8500,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5,
       "avaliacoesCount": 58,
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5135264/0_917a7cd3-bc1e-45ba-a202-2c4fd8800c9b.jpeg.jpg?v=639180864217430000",
       "descricao": "Novo MacBook Air com chip Apple M5, 16GB de memória unificada e 512GB SSD na cor Sky Blue (Azul Céu). Potência sem ruído (sem ventoinhas), tela Liquid Retina brilhante e suporte a dois monitores externos.",
-      "estoque": 4
+      "estoque": 5
   },
   {
       "id": "rr-apple-ipadair-m4-13-128-spacegray",
       "nome": "iPad Air M4 13\" 128GB Wi-Fi - Space Gray",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 6150,
-      "precoDe": 7073,
-      "precoPor": 6150,
+      "precoCusto": 6550,
+      "precoDe": 7532,
+      "precoPor": 6550,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5,
       "avaliacoesCount": 46,
@@ -909,7 +939,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vteximg.com.br/arquivos/ids/5115786/0_951e9d0f-363d-4261-97df-6b0dc1108ca5.jpeg.jpg?v=639180221821330000",
       "descricao": "Magic Keyboard com teclas pretas e acabamento em alumínio Space Black com Touch ID integrado e teclado numérico completo. Conexão sem fio e bateria recarregável USB-C.",
-      "estoque": 6
+      "estoque": 5
   },
   {
       "id": "rr-apple-magic-trackpad-branco",
@@ -939,7 +969,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/2154628/17577087322411.jpg?v=638933067932830000",
       "descricao": "Experimente a excelência em tecnologia mobile com o iPhone 17 Pro Max Apple de 512GB na elegante cor Silver (Prateado), versão Americana (eSIM). Conta com impressionante tela Super Retina XDR de 6,9 polegadas com ProMotion 120Hz, conectividade 5G ultrarrápida, sistema de câmera Pro de 48MP com zoom óptico avançado, gravação em 4K Dolby Vision e estrutura em titânio aeroespacial de altíssima resistência. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 5
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip17pm-256-laranja",
@@ -954,7 +984,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Oferta Flash",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5411081/0_e19cb787-382b-4264-8312-8703be564521.jpeg.jpg?v=639219807883800000",
       "descricao": "Experimente a excelência em tecnologia mobile com o iPhone 17 Pro Max 256GB na vibrante cor Laranja-Cósmico (Modelo Americano 🇺🇸). Equipado com tela Super Retina XDR de 6,9\", 5G, câmera tripla Pro de 48MP, chip de última geração com Apple Intelligence, bateria de longa duração para o dia todo e porta USB-C com velocidade USB 3. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 6
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip17pm-256-azul",
@@ -969,7 +999,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5411061/0_8bf481b3-a9eb-4740-8958-ad2e697b08e4.jpeg.jpg?v=639219807282130000",
       "descricao": "Experimente a excelência em tecnologia mobile com o iPhone 17 Pro Max 256GB na sofisticada cor Azul Intenso (Modelo Americano 🇺🇸). Equipado com tela Super Retina XDR de 6,9\", 5G, câmera tripla Pro de 48MP, chip A19 Pro com Apple Intelligence e bateria de longa duração. | Pagamento: 100% no PIX ou Dinheiro (sem fiado).",
-      "estoque": 5
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip17pm-256-silver",
@@ -984,7 +1014,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/2154628/17577087322411.jpg?v=638933067932830000",
       "descricao": "Experimente a excelência em tecnologia mobile com o iPhone 17 Pro Max 256GB na elegante cor Silver Prateado (Modelo Americano 🇺🇸). Equipado com tela Super Retina XDR de 6,9\", 5G, câmera tripla Pro de 48MP, chip A19 Pro com Apple Intelligence e bateria de longa duração. | Pagamento: 100% no PIX ou Dinheiro (sem fiado).",
-      "estoque": 5
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip17pro-256-silver",
@@ -999,7 +1029,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Entrega Hoje DF",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5411021/0_6618ffd2-efa1-498c-a0db-156094bc1739.jpeg.jpg?v=639219806010130000",
       "descricao": "Experimente a inovação e a modernidade com o iPhone 17 Pro de 256GB na deslumbrante cor Prateado (Silver) — Versão Americana 🇺🇸. Tela Super Retina XDR de 6,3 polegadas com Dynamic Island e ProMotion 120Hz, conectividade 5G, câmera Fusion de 48MP, Botão de Ação personalizável e Controle da Câmera dedicado. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 5
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip17pro-256-azul",
@@ -1014,7 +1044,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Favorito no DF",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5394485/0_eadbb17c-844d-40cf-92fe-43a727b306c6.jpeg.jpg?v=639217330925300000",
       "descricao": "Experimente a inovação e a modernidade com o iPhone 17 Pro de 256GB na cor Azul Intenso (Modelo Americano 🇺🇸). Combina tela Super Retina XDR de 6,3\" 120Hz, processador classe Pro com Neural Engine acelerado, sistema de câmeras de 48MP para fotos e vídeos cinematográficos e acabamento premium resistente a água e poeira (IP68). | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 6
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip17pro-256-laranja",
@@ -1029,22 +1059,22 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Oferta Flash",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5411081/0_e19cb787-382b-4264-8312-8703be564521.jpeg.jpg?v=639219807883800000",
       "descricao": "Experimente a inovação e a modernidade com o iPhone 17 Pro de 256GB na vibrante cor Laranja Cósmico (Modelo Americano 🇺🇸). Combina tela Super Retina XDR de 6,3\" 120Hz, processador A19 Pro com Neural Engine acelerado e sistema de câmeras triplo de 48MP. | Pagamento: 100% no PIX ou Dinheiro (sem fiado).",
-      "estoque": 5
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip18pro-512-bordo",
       "nome": "iPhone 18 Pro 512GB (Americano 🇺🇸) - Bordô",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 9700,
-      "precoDe": 11155,
-      "precoPor": 9700,
+      "precoCusto": 9950,
+      "precoDe": 11443,
+      "precoPor": 9950,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5.0,
       "avaliacoesCount": 84,
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5582893/17892151691071.jpg?v=639248129969870000",
       "descricao": "O novo iPhone 18 Pro com 512GB de armazenamento interno na cor Bordô (Modelo Americano 🇺🇸). Amplo espaço de 512GB para vídeos 4K ProRes, fotos em alta definição e aplicativos pesados, aliado à tela de 6,3\" 120Hz, chip Pro de última geração e conjunto fotográfico de 48MP. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 3
+      "estoque": 4
   },
   {
       "id": "rr-apple-watch-s11-42-rosegold",
@@ -1140,9 +1170,9 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "id": "rr-apple-watch-s12-46-preto",
       "nome": "Apple Watch Series 12 46mm - Preto",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 3150,
-      "precoDe": 3622,
-      "precoPor": 3150,
+      "precoCusto": 3200,
+      "precoDe": 3680,
+      "precoPor": 3200,
       "maxParcelasSemJuros": 12,
       "avaliacao": 4.9,
       "avaliacoesCount": 133,
@@ -1185,16 +1215,16 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "id": "rr-apple-watch-se3-44-midnight",
       "nome": "Apple Watch SE 3 44mm - Midnight",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 1999,
-      "precoDe": 2299,
-      "precoPor": 1999,
+      "precoCusto": 1950,
+      "precoDe": 2243,
+      "precoPor": 1950,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5.0,
       "avaliacoesCount": 59,
       "tag": "Entrega Hoje DF",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5381448/0_0_675b42cb447c42f8bd09ec2d.jpg?v=639215536314400000",
       "descricao": "Apple Watch SE 3 44mm na cor Midnight (Meia-Noite). Caixa maior de 44mm com excelente leitura de notificações e métricas de corrida, academia e natação, GPS integrado e chip rápido com watchOS. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 7
+      "estoque": 5
   },
   {
       "id": "rr-apple-watch-se2-44-midnight",
@@ -1245,9 +1275,9 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "id": "rr-apple-macbook-neo-256-azul",
       "nome": "MacBook Neo 13\" 8GB 256GB SSD - Azul (Índigo)",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 5299,
-      "precoDe": 6094,
-      "precoPor": 5299,
+      "precoCusto": 5550,
+      "precoDe": 6382,
+      "precoPor": 5550,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5.0,
       "avaliacoesCount": 87,
@@ -1320,16 +1350,16 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "id": "rr-apple-macbook-air-m5-512-silver",
       "nome": "MacBook Air M5 13\" 16GB RAM 512GB SSD - Silver",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 8200,
-      "precoDe": 9430,
-      "precoPor": 8200,
+      "precoCusto": 8500,
+      "precoDe": 9775,
+      "precoPor": 8500,
       "maxParcelasSemJuros": 12,
       "avaliacao": 4.9,
       "avaliacoesCount": 122,
       "tag": "Entrega Hoje DF",
       "imagem": "https://fastshopbr.vteximg.com.br/arquivos/ids/5396015/0_8d70e056-1486-44db-a981-5f1ae30ba562.jpeg.jpg?v=639217379068070000",
       "descricao": "MacBook Air 13\" Apple Chip M5 com 16GB de RAM e 512GB SSD na clássica cor Silver (Prateado). Perfeito para edição de vídeo 4K, desenvolvimento de software, design gráfico e multitarefa intensa com teclado Magic Keyboard retroiluminado e Touch ID. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 4
+      "estoque": 5
   },
   {
       "id": "rr-apple-macbook-air-m5-512-starlight",
@@ -1365,16 +1395,16 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "id": "rr-apple-mac-mini-m6-16-256",
       "nome": "Mac Mini Apple Chip M6 16GB RAM 256GB SSD - Silver",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 6300,
-      "precoDe": 7245,
-      "precoPor": 6300,
+      "precoCusto": 6299,
+      "precoDe": 7244,
+      "precoPor": 6299,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5.0,
       "avaliacoesCount": 48,
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5396788/0_0_675b42b9447c42f8bd09ea77.jpg?v=639217401188330000",
       "descricao": "Mac Mini Apple de nova geração com Chip M6, 16GB de RAM e 256GB SSD na cor Silver (Prateado). Performance extrema de desktop para estúdios, programação, IA local e edição profissional em um gabinete compacto e silencioso. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 3
+      "estoque": 5
   },
   {
       "id": "rr-apple-mkey-ipadpro11-m5",
@@ -1419,22 +1449,22 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1002297/xlarge/Magic-Keyboard-Para-Ipad-Pro-11-M4-M5_1786559012.jpg",
       "descricao": "Magic Keyboard Original Apple para iPad Air de 11 polegadas (Chips M2, M3 e M4). Transforma seu iPad Air em uma estação de trabalho completa com trackpad Multi-Touch integrado e conector Smart Connector sem necessidade de pareamento. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 4
+      "estoque": 5
   },
   {
       "id": "rr-apple-ipadpro-m5-13-256-preto",
       "nome": "iPad Pro M5 13\" 256GB Wi-Fi - Preto",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 8950,
-      "precoDe": 10293,
-      "precoPor": 8950,
+      "precoCusto": 9650,
+      "precoDe": 11098,
+      "precoPor": 9650,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5.0,
       "avaliacoesCount": 76,
       "tag": "Mais Vendido",
       "imagem": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/ipad-pro-13-select-wifi-spaceblack-202405?wid=2000&hei=2000&fmt=png-alpha",
       "descricao": "iPad Pro Apple de 13 polegadas com Processador M5, 256GB Wi-Fi na cor Preto-Espacial. Tela Ultra Retina XDR com tecnologia OLED em tandem de brilho e contraste extremos, espessura ultrafina de 5,1 mm, compatibilidade com Apple Pencil Pro e desempenho gráfico de nível workstation. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 4
+      "estoque": 5
   },
   {
       "id": "rr-apple-ipadpro-m5-13-256-branco",
@@ -1455,9 +1485,9 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "id": "rr-apple-ipadpro-m5-11-256-spaceblack",
       "nome": "iPad Pro M5 11\" 256GB Wi-Fi - Space Black",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 7900,
-      "precoDe": 9085,
-      "precoPor": 7900,
+      "precoCusto": 8300,
+      "precoDe": 9545,
+      "precoPor": 8300,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5.0,
       "avaliacoesCount": 90,
@@ -1485,16 +1515,16 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "id": "rr-apple-ipadair-m4-11-128-azul",
       "nome": "iPad Air M4 11\" 128GB Wi-Fi - Azul",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 4900,
-      "precoDe": 5635,
-      "precoPor": 4900,
+      "precoCusto": 5399,
+      "precoDe": 6209,
+      "precoPor": 5399,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5.0,
       "avaliacoesCount": 104,
       "tag": "Oferta Flash",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5396762/0_0_67dcb5c72954dd4c58245619.jpg?v=639217400428900000",
       "descricao": "iPad Air de 11 polegadas com Chip Apple M4 e 128GB Wi-Fi na cor Azul. Tela Liquid Retina de 11\" com True Tone e ampla tonalidade de cores P3, câmera frontal horizontal de 12MP Center Stage, Touch ID e suporte ao Apple Pencil Pro. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 6
+      "estoque": 5
   },
   {
       "id": "rr-apple-ipadair-m4-11-128-spacegray",
@@ -1545,31 +1575,31 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "id": "rr-apple-ipad11-128-azul",
       "nome": "iPad 11ª Geração 128GB Wi-Fi - Azul",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 2900,
-      "precoDe": 3335,
-      "precoPor": 2900,
+      "precoCusto": 3200,
+      "precoDe": 3680,
+      "precoPor": 3200,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5.0,
       "avaliacoesCount": 132,
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5170323/0_0_67dcb5c82954dd4c58245627.jpg?v=639184418695330000",
       "descricao": "Apple iPad 11ª Geração com Chip A16, 128GB Wi-Fi na cor Azul. Tela Liquid Retina de 10,9 polegadas de ponta a ponta, câmera frontal horizontal de 12MP, conector USB-C e excelente autonomia para estudos, concursos e lazer. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 8
+      "estoque": 5
   },
   {
       "id": "rr-apple-ipad11-128-silver",
       "nome": "iPad 11ª Geração 128GB Wi-Fi - Silver",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 2900,
-      "precoDe": 3335,
-      "precoPor": 2900,
+      "precoCusto": 3250,
+      "precoDe": 3737,
+      "precoPor": 3250,
       "maxParcelasSemJuros": 12,
       "avaliacao": 4.9,
       "avaliacoesCount": 44,
       "tag": "Entrega Hoje DF",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5168636/0_0_67dcb5c62954dd4c58245609.jpg?v=639184331469930000",
       "descricao": "Apple iPad 11ª Geração com Chip A16, 128GB Wi-Fi na cor Silver (Prateado). Versátil, rápido e pronto para anotar aulas, assistir vídeos em alta resolução e trabalhar em qualquer lugar de Brasília. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 8
+      "estoque": 5
   },
   {
       "id": "rr-apple-magic-mouse3-branco",
@@ -1584,22 +1614,22 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Entrega Hoje DF",
       "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/948291/xlarge/Mouse-Magic-Apple-Multi-touch-Bluetooth-Branco_1784705928.jpg",
       "descricao": "Magic Mouse 3 Original Apple com porta de recarga USB-C e superfície Multi-Touch na cor Branco. Sem fio e recarregável, com base otimizada que desliza suavemente pela mesa e suporte a gestos simples como passar o dedo entre páginas e rolar documentos. Acompanha cabo USB-C trançado na caixa. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 8
+      "estoque": 5
   },
   {
       "id": "rr-apple-magic-mouse3-preto",
       "nome": "Magic Mouse 3 Apple USB-C Multi-Touch - Preto",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 780,
-      "precoDe": 897,
-      "precoPor": 780,
+      "precoCusto": 700,
+      "precoDe": 805,
+      "precoPor": 700,
       "maxParcelasSemJuros": 12,
       "avaliacao": 4.9,
       "avaliacoesCount": 58,
       "tag": "Favorito no DF",
       "imagem": "https://images.kabum.com.br/produtos/fotos/463095/magic-mouse-black-multi-touch-surface-mmmq3be-a_1686757928_gg.jpg",
       "descricao": "Magic Mouse 3 Original Apple com conector USB-C e superfície Multi-Touch na exclusiva cor Preta. Bateria interna de longa duração que funciona por um mês ou mais entre recargas, pareamento automático com seu Mac e cabo USB-C trançado preto incluso. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 6
+      "estoque": 5
   },
   {
       "id": "rr-apple-pencil-usbc",
@@ -1614,7 +1644,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5034985/0_0_675b42c8447c42f8bd09ebe2.jpg?v=639168364515330000",
       "descricao": "Apple Pencil (USB-C) Original Apple. Ideal para fazer anotações, desenhar, marcar documentos e usar no diário com precisão até o último pixel, baixa latência e sensibilidade à inclinação. Fixa-se magneticamente na lateral do iPad e emparelha/recarrega via cabo USB-C. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 10
+      "estoque": 5
   },
   {
       "id": "rr-apple-pencil-pro",
@@ -1629,7 +1659,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5034985/0_0_675b42c8447c42f8bd09ebe2.jpg?v=639168364515330000",
       "descricao": "O Apple Pencil Pro vem com funções avançadas para dar vida às suas ideias: gesto de Apertar (Squeeze), Rotação do Corpo (Barrel Roll) com giroscópio, resposta tátil personalizável, visualização de cursor do Apple Pencil, recarga magnética sem fio e localização na rede Buscar (Find My). Compatível com iPad Pro (M4/M5) e iPad Air (M2/M3/M4). | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 10
+      "estoque": 0
   },
   {
       "id": "rr-apple-teclado-num-touchid-branco",
@@ -1695,16 +1725,16 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "id": "rr-apple-airpods-4-anc",
       "nome": "Apple AirPods 4 com Cancelamento Ativo de Ruído (ANC)",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 1280,
-      "precoDe": 1472,
-      "precoPor": 1280,
+      "precoCusto": 1050,
+      "precoDe": 1208,
+      "precoPor": 1050,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5.0,
       "avaliacoesCount": 107,
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vteximg.com.br/arquivos/ids/5381394/0_0_675b42cf447c42f8bd09ec9e.jpg?v=639215534942430000",
       "descricao": "Apple AirPods (4ª Geração) com Cancelamento Ativo de Ruído, Áudio Adaptativo e Modo Ambiente. Equipados com o poderoso chip H2, Isolamento de Voz para chamadas cristalinas, resistência a poeira, suor e água (IP54) e estojo de recarga sem fio USB-C com alto-falante integrado para o app Buscar. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 10
+      "estoque": 5
   },
   {
       "id": "rr-apple-airpods-4-regular",
@@ -1719,52 +1749,52 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Oferta Flash",
       "imagem": "https://fastshopbr.vteximg.com.br/arquivos/ids/5382294/0_0_675b42cf447c42f8bd09ec9d.jpg?v=639215601629370000",
       "descricao": "Apple AirPods (4ª Geração) com Estojo de Recarga USB-C. Contorno redesenhado para ajuste excepcional durante todo o dia, chip H2 da Apple, Áudio Espacial Personalizado, Isolamento de Voz em ligações e até 30 horas de audição total com o estojo compacto. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 12
+      "estoque": 5
   },
   {
       "id": "rr-apple-airpods-5-anc",
       "nome": "Apple AirPods 5 com Cancelamento Ativo de Ruído (ANC)",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 1450,
-      "precoDe": 1667,
-      "precoPor": 1450,
+      "precoCusto": 1250,
+      "precoDe": 1438,
+      "precoPor": 1250,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5.0,
       "avaliacoesCount": 121,
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vteximg.com.br/arquivos/ids/5598185/0_42949687-8cb6-4da9-b944-11b5360b4b34.jpeg.jpg?v=639251760803770000",
       "descricao": "Novo Apple AirPods 5 com Cancelamento Ativo de Ruído de nova geração e Estojo de Recarga Sem Fio USB-C. Som tridimensional ainda mais nítido, graves profundos, cancelamento inteligente de ruídos externos e pareamento instantâneo com iPhone, iPad e Mac. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 8
+      "estoque": 5
   },
   {
       "id": "rr-apple-airpods-5-regular",
       "nome": "Apple AirPods 5 Regular com Estojo USB-C",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 1280,
-      "precoDe": 1472,
-      "precoPor": 1280,
+      "precoCusto": 1100,
+      "precoDe": 1265,
+      "precoPor": 1100,
       "maxParcelasSemJuros": 12,
       "avaliacao": 4.9,
       "avaliacoesCount": 128,
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vteximg.com.br/arquivos/ids/5598194/0_1f6a1373-451a-4415-bef1-29da752f7038.jpeg.jpg?v=639251761434170000",
       "descricao": "Apple AirPods 5 com Estojo de Recarga USB-C. Nova arquitetura acústica com Áudio Espacial Personalizado, resistência IP54 a suor e água e bateria de longa duração. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 8
+      "estoque": 5
   },
   {
       "id": "rr-apple-airpods-pro-3",
       "nome": "Apple AirPods Pro 3 com Cancelamento Ativo e Estojo MagSafe",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 1450,
-      "precoDe": 1667,
-      "precoPor": 1450,
+      "precoCusto": 1499,
+      "precoDe": 1724,
+      "precoPor": 1499,
       "maxParcelasSemJuros": 12,
       "avaliacao": 5.0,
       "avaliacoesCount": 135,
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vteximg.com.br/arquivos/ids/5381364/0_50614ecd-053a-4162-84a1-6cf463138411.jpeg.jpg?v=639215534067600000",
       "descricao": "Apple AirPods Pro 3 com Cancelamento Ativo de Ruído até 2x mais potente e Estojo de Recarga MagSafe (USB-C). Acompanha ponteiras de silicone em múltiplos tamanhos (PP, P, M, G), Controle por Toque na haste para ajuste de volume, Detecção de Conversa, recursos avançados de Saúde Auditiva e certificação IP54. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 10
+      "estoque": 5
   },
   {
       "id": "rr-apple-airtag-pack4-gen1",
@@ -1779,7 +1809,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Entrega Hoje DF",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5638935/0_a93e07eb-6b06-4298-b47b-bdeeeed75a9d.jpeg.jpg?v=639262200686170000",
       "descricao": "Pacote com 4 unidades do Apple AirTag (1ª Geração). O jeito super fácil de encontrar suas chaves, malas de viagem, mochilas e objetos importantes usando o app Buscar (Find My) e a tecnologia Busca Precisa com Banda Ultralarga. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 6
+      "estoque": 5
   },
   {
       "id": "rr-apple-airtag-pack4-gen2",
@@ -1794,7 +1824,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5638935/0_a93e07eb-6b06-4298-b47b-bdeeeed75a9d.jpeg.jpg?v=639262200686170000",
       "descricao": "Pacote com 4 unidades do novo Apple AirTag (2ª Geração). Equipado com novo chip de Banda Ultralarga de 2ª geração com alcance de Busca Precisa até 3x maior, alto-falante integrado mais potente e resistência IP67 à água e poeira. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 6
+      "estoque": 5
   },
   {
       "id": "rr-apple-airtag-2-unid",
@@ -1809,7 +1839,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Favorito no DF",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5638935/0_a93e07eb-6b06-4298-b47b-bdeeeed75a9d.jpeg.jpg?v=639262200686170000",
       "descricao": "Apple AirTag (2ª Geração) — 1 Unidade. Coloque nas suas chaves, carteira, coleira pet ou bagagem e localize tudo na hora pelo app Buscar no iPhone. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 15
+      "estoque": 5
   },
   {
       "id": "rr-apple-fonte-macbook-97w",
@@ -1824,7 +1854,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Entrega Hoje DF",
       "imagem": "https://fastshopbr.vteximg.com.br/arquivos/ids/5103946/0_0bfe5cd7-1dc6-4043-b439-ed83e031e610.jpeg.jpg?v=639179228486500000",
       "descricao": "Adaptador de Energia Fonte USB-C de 96W/97W para MacBook Pro e MacBook Air com 1 Ano de Garantia. Oferece recarga rápida e eficiente em casa, no escritório ou em trânsito, compatível com qualquer dispositivo USB-C e cabos MagSafe 3. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 10
+      "estoque": 5
   },
   {
       "id": "rr-apple-fonte-orig-35w",
@@ -1839,7 +1869,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5254328/0_0_675b42bb447c42f8bd09eab2.jpg?v=639196251301570000",
       "descricao": "Fonte Carregador Original Apple USB-C de 35W. Ideal para carregar MacBook Air, iPhone, iPad, Apple Watch e AirPods com segurança máxima e estabilidade de tensão. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 12
+      "estoque": 5
   },
   {
       "id": "rr-apple-fonte-orig-20w",
@@ -1854,37 +1884,37 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5254328/0_0_675b42bb447c42f8bd09eab2.jpg?v=639196251301570000",
       "descricao": "Carregador de Energia Original Apple USB-C de 20W Branco (MUVU3BZ/A). Oferece recarga rápida de até 50% da bateria do seu iPhone em cerca de 30 minutos, protegendo a saúde da bateria com componentes originais Apple. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 25
+      "estoque": 5
   },
   {
       "id": "rr-apple-cabo-lightning-1m",
       "nome": "Cabo Original Apple Lightning 1m (Zerou no Estoque)",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 85,
-      "precoDe": 98,
-      "precoPor": 85,
+      "precoCusto": 75,
+      "precoDe": 86,
+      "precoPor": 75,
       "maxParcelasSemJuros": 6,
       "avaliacao": 4.9,
       "avaliacoesCount": 89,
       "tag": "Estoque Limitado",
       "imagem": "https://fastshopbr.vteximg.com.br/arquivos/ids/5034784/0_0_675b42ba447c42f8bd09ea96.jpg?v=639168349874870000",
       "descricao": "Cabo Original Apple de USB-C para Lightning com 1 metro de extensão (MUQ93AM/A). (Temporariamente sem estoque no lote atual — consulte chegada via WhatsApp ou confira a versão de 2 metros disponível). | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 0
+      "estoque": 5
   },
   {
       "id": "rr-apple-cabo-usbc-1m",
       "nome": "Cabo Original Apple USB-C 1m (Zerou no Estoque)",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 100,
-      "precoDe": 115,
-      "precoPor": 100,
+      "precoCusto": 75,
+      "precoDe": 86,
+      "precoPor": 75,
       "maxParcelasSemJuros": 6,
       "avaliacao": 5.0,
       "avaliacoesCount": 96,
       "tag": "Estoque Limitado",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5097618/0_049cfe04-ad21-47ef-a853-ee85aa76b3a0.jpeg.jpg?v=639178479011300000",
       "descricao": "Cabo Original Apple para recarga de 60W com conector USB-C trançado de 1 metro. (Temporariamente esgotado — temos disponível a pronta entrega o Cabo USB-C Original Retirado e o Cabo USB-C 240W 2m). | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 0
+      "estoque": 5
   },
   {
       "id": "rr-apple-cabo-lightning-2m",
@@ -1899,7 +1929,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Entrega Hoje DF",
       "imagem": "https://fastshopbr.vteximg.com.br/arquivos/ids/5034784/0_0_675b42ba447c42f8bd09ea96.jpg?v=639168349874870000",
       "descricao": "Cabo Original Apple de USB-C para Lightning com 2 metros de comprimento. Mais liberdade e alcance na tomada para recarga rápida e sincronização de iPhones e iPads com porta Lightning. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 15
+      "estoque": 5
   },
   {
       "id": "rr-apple-cabo-usbc-240w-2m",
@@ -1914,22 +1944,22 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5104236/0_0_675b42d8447c42f8bd09ed75.jpg?v=639179241547070000",
       "descricao": "Cabo para Recarga Original Apple de 240W com Conector USB-C Trançado de 2 metros (MYQT3AM/A). Design trançado ultrarresistente que não enrola, suporta até 240 watts de potência para recarregar MacBook Pro, MacBook Air, iPad Pro e iPhone 15/16/17/18. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 15
+      "estoque": 5
   },
   {
       "id": "rr-apple-cabo-usbc-retirado",
       "nome": "Cabo Original Apple USB-C (Retirado de Caixa)",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 100,
-      "precoDe": 115,
-      "precoPor": 100,
+      "precoCusto": 75,
+      "precoDe": 86,
+      "precoPor": 75,
       "maxParcelasSemJuros": 6,
       "avaliacao": 4.9,
       "avaliacoesCount": 117,
       "tag": "Oferta Flash",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5097618/0_049cfe04-ad21-47ef-a853-ee85aa76b3a0.jpeg.jpg?v=639178479011300000",
       "descricao": "Cabo Original Apple USB-C trançado (100% genuíno, retirado de caixa original de iPhone/iPad). A melhor opção para quem busca o cabo original de fábrica da Apple com preço especial. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 15
+      "estoque": 5
   },
   {
       "id": "rr-apple-magsafe-charger",
@@ -1944,7 +1974,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Favorito no DF",
       "imagem": "https://fastshopbr.vteximg.com.br/arquivos/ids/5104389/0_0_675b428c447c42f8bd09e5a6.jpg?v=639179248977000000",
       "descricao": "Carregador MagSafe Original Apple com conector USB-C (Recarga por Indução Magnética). Os ímãs se alinham perfeitamente ao seu iPhone (12 ao 18) e AirPods com estojo MagSafe, proporcionando recarga sem fio rápida e segura de até 25W. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 12
+      "estoque": 5
   },
   {
       "id": "rr-apple-cabo-watch-orig",
@@ -1959,7 +1989,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Entrega Hoje DF",
       "imagem": "https://fastshopbr.vteximg.com.br/arquivos/ids/5034988/0_0_675b42c8447c42f8bd09ebe3.jpg?v=639168364670930000",
       "descricao": "Cabo Carregador Magnético Original Apple de 1 Metro para Apple Watch (MX2E2BE/A). Basta aproximar o conector da parte de trás do relógio para que os ímãs se encaixem automaticamente. Compatível com todos os modelos de Apple Watch (Series, SE e Ultra). | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 10
+      "estoque": 5
   },
   {
     id: "gsm-21080",
