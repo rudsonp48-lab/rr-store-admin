@@ -375,26 +375,46 @@ export default function ProductsPanel({ products, isPublished, publish }: Props)
       <ul className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
         {filtered.map((p) => {
           const m = calcProfitMetrics(p.precoCusto ?? 0, p.precoPor, p.precoPix);
+          const isOutOfStock = (p.estoque ?? 0) <= 0;
           return (
             <li
               key={p.id}
-              className="flex gap-3 rounded-xl border border-neutral-800 bg-neutral-950 p-3"
+              className={`flex gap-3 rounded-xl border p-3 ${
+                isOutOfStock
+                  ? 'border-red-900/50 bg-red-950/15'
+                  : 'border-neutral-800 bg-neutral-950'
+              }`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={p.imagem}
                 alt={p.nome}
                 loading="lazy"
-                className="w-16 h-16 rounded-lg object-contain bg-white p-1 shrink-0"
+                className={`w-16 h-16 rounded-lg object-contain bg-white p-1 shrink-0 ${
+                  isOutOfStock ? 'opacity-55 grayscale' : ''
+                }`}
               />
               <div className="min-w-0 flex-1 space-y-1">
-                <p className="text-sm font-medium leading-snug line-clamp-2">{p.nome}</p>
+                <div className="flex items-start gap-1.5">
+                  <p
+                    className={`text-sm font-medium leading-snug line-clamp-2 flex-1 ${
+                      isOutOfStock ? 'line-through decoration-red-500/80 text-neutral-400' : ''
+                    }`}
+                  >
+                    {p.nome}
+                  </p>
+                  {isOutOfStock && (
+                    <span className="shrink-0 rounded-md bg-red-600 px-1.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-white">
+                      Em falta
+                    </span>
+                  )}
+                </div>
 
                 <div className="flex flex-wrap items-center gap-x-3 gap-y-0.5 text-xs">
                   <span className="text-neutral-400">
                     Atacado: <strong className="text-neutral-200">{formatBRL(m.cost)}</strong>
                   </span>
-                  <span className="text-emerald-400 font-bold">
+                  <span className={isOutOfStock ? 'text-neutral-500 line-through font-bold' : 'text-emerald-400 font-bold'}>
                     Venda: {formatBRL(m.sale)}
                   </span>
                 </div>
@@ -408,8 +428,8 @@ export default function ProductsPanel({ products, isPublished, publish }: Props)
                   </span>
                 </div>
 
-                <p className="text-[11px] text-neutral-500">
-                  Estoque: {p.estoque} · {p.tag}
+                <p className={`text-[11px] ${isOutOfStock ? 'text-red-400 font-semibold' : 'text-neutral-500'}`}>
+                  {isOutOfStock ? 'Em falta (Estoque: 0)' : `Estoque: ${p.estoque}`} · {p.tag}
                 </p>
               </div>
               <div className="flex flex-col gap-1 shrink-0">

@@ -292,7 +292,11 @@ Zerou
 
 ■185`;
 
-type FilterTab = 'todos' | 'alterados' | 'zerados' | 'sem_match';
+type FilterTab = 'todos' | 'alterados' | 'zerados' | 'sem_match' | 'fora_lista';
+
+function isIphoneCatalogProduct(p: Product): boolean {
+  return p.id.startsWith('rr-apple-') && /\biphone\b/i.test(p.nome);
+}
 
 export default function ApplePriceUpdaterModal({
   isOpen,
@@ -306,6 +310,7 @@ export default function ApplePriceUpdaterModal({
   const [filterTab, setFilterTab] = useState<FilterTab>('todos');
   const [search, setSearch] = useState('');
   const [zeroOutStock, setZeroOutStock] = useState(true);
+  const [markUnlistedIphonesOutOfStock, setMarkUnlistedIphonesOutOfStock] = useState(true);
   const [autoCreateNew, setAutoCreateNew] = useState(true);
   const [isPublishing, setIsPublishing] = useState(false);
 
@@ -331,6 +336,20 @@ export default function ApplePriceUpdaterModal({
     setItems((prev) => prev.map((it) => ({ ...it, selected: select })));
   };
 
+  const listHasIphones = useMemo(
+    () => items.some((i) => /\biphone\b/i.test(i.header)),
+    [items]
+  );
+
+  // iPhones já cadastrados no catálogo que NÃO vieram na lista colada -> ficarão riscados como "Em falta" (estoque 0)
+  const unlistedIphones = useMemo(() => {
+    if (!listHasIphones) return [];
+    const matchedIds = new Set(
+      items.filter((i) => i.selected && i.matchedProductId && !i.isZerou).map((i) => i.matchedProductId!)
+    );
+    return products.filter((p) => isIphoneCatalogProduct(p) && !matchedIds.has(p.id));
+  }, [items, products, listHasIphones]);
+
   const stats = useMemo(() => {
     const total = items.length;
     const matched = items.filter((i) => !!i.matchedProductId).length;
@@ -341,18 +360,21 @@ export default function ApplePriceUpdaterModal({
     const noMatch = total - matched;
     const selectedMatchedCount = items.filter((i) => i.selected && !!i.matchedProductId).length;
     const selectedNewCount = items.filter((i) => i.selected && !i.matchedProductId).length;
-    const totalSelected = selectedMatchedCount + (autoCreateNew ? selectedNewCount : 0);
+    const unlistedOutCount = markUnlistedIphonesOutOfStock ? unlistedIphones.length : 0;
+    const totalSelected =
+      selectedMatchedCount + (autoCreateNew ? selectedNewCount : 0) + unlistedOutCount;
     return {
       total,
       matched,
       zerados,
       changed,
       noMatch,
+      unlistedCount: unlistedIphones.length,
       selectedMatchedCount,
       selectedNewCount,
       totalSelected,
     };
-  }, [items, autoCreateNew]);
+  }, [items, autoCreateNew, markUnlistedIphonesOutOfStock, unlistedIphones.length]);
 
   const filteredItems = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -381,22 +403,19 @@ export default function ApplePriceUpdaterModal({
       ? items.filter((i) => i.selected && !i.matchedProductId)
       : [];
 
-    if (selectedMatched.length === 0 && selectedNew.length === 0) {
+    if (
+      selectedMatched.length === 0 &&
+      selectedNew.length === 0 &&
+      !(markUnlistedIphonesOutOfStock && unlistedIphones.length > 0)
+    ) {
       alert('Nenhum item selecionado para atualizar ou cadastrar.');
       return;
     }
 
     const getSiblingGroupKey = (id: string): string | null => {
+      // iPhones NÃO recebem preço/estoque copiado de irmãos: somente os iPhones presentes na lista ficam em estoque;
+      // os demais ficam marcados como "Em falta" (estoque 0).
       const prefixes = [
-        'rr-apple-ip18duo-256-',
-        'rr-apple-ip18duo-512-',
-        'rr-apple-ip18pro-256-',
-        'rr-apple-ip18pro-512-',
-        'rr-apple-ip18pm-256-',
-        'rr-apple-ip18pm-512-',
-        'rr-apple-ip17pm-256-',
-        'rr-apple-ip17pm-512-',
-        'rr-apple-ip17pro-256-',
         'rr-apple-watch-s11-42-',
         'rr-apple-watch-s12-42-',
         'rr-apple-watch-s12-46-',
@@ -418,12 +437,24 @@ export default function ApplePriceUpdaterModal({
       }
     }
 
+    let markedEmFaltaCount = 0;
+
     setIsPublishing(true);
     try {
-      // 1. Atualiza produtos existentes no catálogo (e sincroniza cores irmãs da mesma capacidade que não vieram na lista)
+      // 1. Atualiza produtos existentes no catálogo:
+      //    - iPhones da lista recebem preço atualizado e estoque ativo
+      //    - iPhones FORA da lista (ou marcados "zerou") permanecem no catálogo com estoque 0 ("Em falta" / riscado)
       const updatedCatalog = products.map((prod) => {
         const itemUpdate = selectedMatched.find((it) => it.matchedProductId === prod.id);
         if (!itemUpdate) {
+          if (markUnlistedIphonesOutOfStock && listHasIphones && isIphoneCatalogProduct(prod)) {
+            markedEmFaltaCount++;
+            return {
+              ...prod,
+              estoque: 0,
+            };
+          }
+
           const gKey = getSiblingGroupKey(prod.id);
           const siblingPrice = gKey ? siblingGroupFallbackPrice.get(gKey) : undefined;
           if (siblingPrice && siblingPrice > 0) {
@@ -442,12 +473,13 @@ export default function ApplePriceUpdaterModal({
         }
 
         if (itemUpdate.isZerou && zeroOutStock) {
+          if (isIphoneCatalogProduct(prod)) markedEmFaltaCount++;
           return {
             ...prod,
             estoque: 0,
-            descricao: prod.descricao.includes('(Zerou no Estoque)')
+            descricao: prod.descricao.includes('(Em falta)')
               ? prod.descricao
-              : `${prod.descricao} (Aguardando reposição de lote)`,
+              : `${prod.descricao.replace(/\s*\(Aguardando reposição de lote\)/g, '')} (Em falta)`,
           };
         }
 
@@ -463,6 +495,9 @@ export default function ApplePriceUpdaterModal({
             maxParcelasSemJuros: parcelas,
             parcelamento: formatInstallment(precoIntegral, parcelas),
             estoque: prod.estoque === 0 ? 5 : prod.estoque,
+            descricao: prod.descricao
+              .replace(/\s*\(Aguardando reposição de lote\)/g, '')
+              .replace(/\s*\(Em falta\)/g, ''),
           };
         }
 
@@ -488,7 +523,10 @@ export default function ApplePriceUpdaterModal({
         msgParts.push(`${selectedMatched.length} produtos atualizados`);
       }
       if (newProductsCreated.length > 0) {
-        msgParts.push(`${newProductsCreated.length} novos produtos cadastrados com foto real`);
+        msgParts.push(`${newProductsCreated.length} novos cadastrados`);
+      }
+      if (markedEmFaltaCount > 0) {
+        msgParts.push(`${markedEmFaltaCount} iPhones marcados como Em falta`);
       }
 
       const ok = await publish(
@@ -588,7 +626,7 @@ export default function ApplePriceUpdaterModal({
           ) : (
             <div className="space-y-4">
               {/* Stat Summary Cards */}
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <div className="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
                 <div className="p-3 rounded-xl bg-neutral-900/40 border border-neutral-800">
                   <span className="text-[10px] uppercase font-bold text-neutral-400">Itens Lidos</span>
                   <p className="text-lg sm:text-xl font-bold text-white mt-0.5">{stats.total}</p>
@@ -602,15 +640,21 @@ export default function ApplePriceUpdaterModal({
                 </div>
 
                 <div className="p-3 rounded-xl bg-neutral-900/40 border border-neutral-800">
-                  <span className="text-[10px] uppercase font-bold text-neutral-400">Zerados no Estoque</span>
+                  <span className="text-[10px] uppercase font-bold text-neutral-400">Zerados na Lista</span>
                   <p className="text-lg sm:text-xl font-bold text-red-400 mt-0.5">{stats.zerados}</p>
                   <p className="text-[10px] text-neutral-500">Estoque será zerado</p>
                 </div>
 
-                <div className="p-3 rounded-xl bg-neutral-900/40 border border-neutral-800">
+                <div className="p-3 rounded-xl bg-red-950/25 border border-red-900/50">
+                  <span className="text-[10px] uppercase font-bold text-red-300">iPhones Em Falta</span>
+                  <p className="text-lg sm:text-xl font-bold text-red-400 mt-0.5">{stats.unlistedCount}</p>
+                  <p className="text-[10px] text-red-300/80">Fora da lista (riscados)</p>
+                </div>
+
+                <div className="p-3 rounded-xl bg-neutral-900/40 border border-neutral-800 col-span-2 sm:col-span-1">
                   <span className="text-[10px] uppercase font-bold text-neutral-400">Novos Produtos</span>
                   <p className="text-lg sm:text-xl font-bold text-emerald-400 mt-0.5">{stats.noMatch}</p>
-                  <p className="text-[10px] text-emerald-300">Prontos para cadastrar com foto</p>
+                  <p className="text-[10px] text-emerald-300">Prontos para cadastrar</p>
                 </div>
               </div>
 
@@ -657,6 +701,18 @@ export default function ApplePriceUpdaterModal({
                   >
                     Novos Produtos ({stats.noMatch})
                   </button>
+                  {listHasIphones && (
+                    <button
+                      onClick={() => setFilterTab('fora_lista')}
+                      className={`px-2.5 py-1.5 rounded-lg text-xs font-medium transition ${
+                        filterTab === 'fora_lista'
+                          ? 'bg-red-500/20 text-red-300 border border-red-500/40'
+                          : 'text-neutral-400 hover:text-white bg-neutral-900'
+                      }`}
+                    >
+                      Fora da lista / Em falta ({stats.unlistedCount})
+                    </button>
+                  )}
                 </div>
 
                 <div className="flex items-center gap-2">
@@ -679,33 +735,93 @@ export default function ApplePriceUpdaterModal({
               </div>
 
               {/* Toggles Options */}
-              <div className="flex flex-col sm:flex-row gap-3 sm:items-center justify-between p-2.5 rounded-xl bg-neutral-900/40 border border-neutral-800/80">
-                <label className="flex items-center gap-2 text-xs text-neutral-300 cursor-pointer select-none">
-                  <input
-                    type="checkbox"
-                    checked={zeroOutStock}
-                    onChange={(e) => setZeroOutStock(e.target.checked)}
-                    className="rounded border-neutral-700 bg-neutral-900 text-emerald-500 focus:ring-0"
-                  />
-                  <span>Zerar estoque dos produtos marcados como <strong>zerou no estoque</strong></span>
-                </label>
+              <div className="flex flex-col gap-2 p-2.5 rounded-xl bg-neutral-900/40 border border-neutral-800/80">
+                <div className="flex flex-col sm:flex-row gap-2.5 sm:items-center justify-between">
+                  <label className="flex items-center gap-2 text-xs text-neutral-300 cursor-pointer select-none">
+                    <input
+                      type="checkbox"
+                      checked={zeroOutStock}
+                      onChange={(e) => setZeroOutStock(e.target.checked)}
+                      className="rounded border-neutral-700 bg-neutral-900 text-emerald-500 focus:ring-0"
+                    />
+                    <span>Zerar estoque dos produtos marcados como <strong>zerou no estoque</strong></span>
+                  </label>
 
-                <label className="flex items-center gap-2 text-xs text-emerald-300 cursor-pointer select-none">
-                  <input
-                    type="checkbox"
-                    checked={autoCreateNew}
-                    onChange={(e) => setAutoCreateNew(e.target.checked)}
-                    className="rounded border-emerald-600 bg-neutral-900 text-emerald-500 focus:ring-0"
-                  />
-                  <span>
-                    Cadastrar novos produtos automaticamente (com <strong>foto real e descrições</strong>)
-                  </span>
-                </label>
+                  <label className="flex items-center gap-2 text-xs text-emerald-300 cursor-pointer select-none">
+                    <input
+                      type="checkbox"
+                      checked={autoCreateNew}
+                      onChange={(e) => setAutoCreateNew(e.target.checked)}
+                      className="rounded border-emerald-600 bg-neutral-900 text-emerald-500 focus:ring-0"
+                    />
+                    <span>
+                      Cadastrar novos produtos automaticamente (com <strong>foto real e descrições</strong>)
+                    </span>
+                  </label>
+                </div>
+
+                {listHasIphones && (
+                  <label className="flex items-center gap-2 text-xs text-red-300 cursor-pointer select-none pt-2 border-t border-neutral-800/80">
+                    <input
+                      type="checkbox"
+                      checked={markUnlistedIphonesOutOfStock}
+                      onChange={(e) => setMarkUnlistedIphonesOutOfStock(e.target.checked)}
+                      className="rounded border-red-700 bg-neutral-900 text-red-500 focus:ring-0"
+                    />
+                    <span>
+                      Manter <strong>somente os iPhones desta lista em estoque</strong> e marcar os outros{' '}
+                      <strong>{unlistedIphones.length} iPhones</strong> fora da lista como{' '}
+                      <strong className="line-through">Em falta</strong> (com risco na vitrine)
+                    </span>
+                  </label>
+                )}
               </div>
 
               {/* Items List */}
               <div className="border border-neutral-800 rounded-xl divide-y divide-neutral-800/60 max-h-[46vh] overflow-y-auto bg-neutral-900/30">
-                {filteredItems.length === 0 ? (
+                {filterTab === 'fora_lista' ? (
+                  unlistedIphones.length === 0 ? (
+                    <div className="p-6 text-center text-xs text-neutral-500">
+                      Todos os iPhones cadastrados na loja estão presentes nesta lista.
+                    </div>
+                  ) : (
+                    unlistedIphones
+                      .filter((p) => !search.trim() || p.nome.toLowerCase().includes(search.trim().toLowerCase()))
+                      .map((prod) => (
+                        <div
+                          key={prod.id}
+                          className="p-2.5 sm:p-3 flex items-center justify-between gap-3 text-xs bg-red-950/15"
+                        >
+                          <div className="flex items-center gap-2.5 min-w-0 flex-1">
+                            {prod.imagem && (
+                              // eslint-disable-next-line @next/next/no-img-element
+                              <img
+                                src={prod.imagem}
+                                alt=""
+                                className="w-9 h-9 rounded-lg object-contain bg-neutral-950 border border-neutral-800 shrink-0 p-0.5 opacity-60 grayscale"
+                              />
+                            )}
+                            <div className="min-w-0 flex-1">
+                              <p className="font-semibold text-neutral-400 line-through decoration-red-500/80 truncate">
+                                {prod.nome}
+                              </p>
+                              <p className="text-[11px] text-red-300/80 truncate">
+                                Não consta na lista colada — ficará visível na vitrine com risco “Em falta”
+                              </p>
+                            </div>
+                          </div>
+                          <div className="text-right shrink-0">
+                            <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-red-950 border border-red-700 text-red-300">
+                              EM FALTA
+                            </span>
+                            <span className="block text-[10px] text-neutral-500 line-through mt-0.5">
+                              {formatBRL(prod.precoPix)}
+                            </span>
+                          </div>
+                        </div>
+                      ))
+                  )
+                ) : filteredItems.length === 0 ? (
                   <div className="p-6 text-center text-xs text-neutral-500">
                     Nenhum item corresponde ao filtro atual.
                   </div>
