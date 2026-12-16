@@ -909,7 +909,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5395853/0_0_675b42cf447c42f8bd09ec97.jpg?v=639217374222870000",
       "descricao": "iPad mini 7 com chip A17 Pro e suporte à Apple Intelligence, 256GB de armazenamento Wi-Fi na cor Space Gray (Cinza-Espacial). Tela Liquid Retina de 8,3 polegadas ultraportátil.",
-      "estoque": 5
+      "estoque": 0
   },
   {
       "id": "rr-apple-ipadmini7-128-cellular-spacegray",
@@ -924,7 +924,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Novidade",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5395826/0_0_675b42d0447c42f8bd09eca3.jpg?v=639217373135200000",
       "descricao": "iPad mini 7 com chip A17 Pro com Apple Intelligence, 128GB de armazenamento e conectividade Wi-Fi + 5G Cellular em Space Gray. Poder concentrado que cabe na palma da mão.",
-      "estoque": 5
+      "estoque": 0
   },
   {
       "id": "rr-apple-teclado-numerico-touchid-preto",
@@ -954,7 +954,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vteximg.com.br/arquivos/ids/5034363/0_0_675b429b447c42f8bd09e74d.jpg?v=639168302823630000",
       "descricao": "Magic Trackpad sem fio e recarregável com superfície de vidro ampla que suporta toda a gama de gestos Multi-Touch e tecnologia Force Touch. Porta USB-C.",
-      "estoque": 7
+      "estoque": 0
   },
   {
       "id": "rr-apple-ip17pm-512-silver",
@@ -1089,7 +1089,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5121364/0_0_675b42c7447c42f8bd09ebcd.jpg?v=639180389957600000",
       "descricao": "Apple Watch Series 11 de 42mm com caixa de alumínio Rose Gold (Ouro Rosa). Design fino e leve com tela Retina Sempre Ativa de amplo ângulo de visão, sensores avançados de saúde (ECG, oxigênio no sangue, monitoramento de sono e frequência cardíaca), resistência à água até 50m e recarga rápida. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 6
+      "estoque": 0
   },
   {
       "id": "rr-apple-watch-s11-42-silver",
@@ -1104,7 +1104,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Entrega Hoje DF",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5647244/0_95473419-6b7a-4bef-b4e6-1fabf74c4988.jpeg.jpg?v=639263848532230000",
       "descricao": "Apple Watch Series 11 42mm na clássica cor Silver (Prateado). Acompanhe seus treinos, receba notificações inteligentes no pulso, monitore métricas completas de saúde e sono com tela OLED brilhante e integração total com seu iPhone. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 6
+      "estoque": 0
   },
   {
       "id": "rr-apple-watch-s11-42-gray",
@@ -1119,7 +1119,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Favorito no DF",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5647779/0_cb725874-583b-42ac-9606-1936e45a4547.jpeg.jpg?v=639263861717500000",
       "descricao": "Apple Watch Series 11 42mm na cor Space Gray (Cinza-Espacial). Caixa de alumínio aeroespacial ultraleve, tela Retina Sempre Ativa, Detecção de Acidente e Queda, GPS integrado de alta precisão e resistência à água para natação e esportes. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 6
+      "estoque": 0
   },
   {
       "id": "rr-apple-watch-s12-42-preto",
@@ -1194,7 +1194,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/4611564/0_0_675b42cb447c42f8bd09ec27.jpg?v=639120559162830000",
       "descricao": "Apple Watch SE 3 de 40mm com Caixa de Alumínio Estelar (Starlight) e Pulseira Esportiva Estelar. Tudo o que você precisa para manter a motivação, conexão e segurança no dia a dia: monitoramento de frequência cardíaca, fases do sono, Detecção de Queda/Acidente e resistência à água de 50 metros. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 8
+      "estoque": 0
   },
   {
       "id": "rr-apple-watch-se3-40-preto",
@@ -1209,7 +1209,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Oferta Flash",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/4612189/0_0_675b42cb447c42f8bd09ec20.jpg?v=639120576170330000",
       "descricao": "Apple Watch SE 3 40mm na cor Preto (Midnight). O melhor custo-benefício em smartwatch original Apple, perfeito para treinos, notificações rápidas, Apple Pay no pulso e acompanhamento diário dos círculos de Atividade. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 8
+      "estoque": 0
   },
   {
       "id": "rr-apple-watch-se3-44-midnight",
@@ -1239,7 +1239,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Oferta Flash",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/4612189/0_0_675b42cb447c42f8bd09ec20.jpg?v=639120576170330000",
       "descricao": "Apple Watch SE 2ª Geração 44mm Caixa de Alumínio Meia-Noite (Midnight). Recursos essenciais de saúde, segurança e conectividade com tela Retina de 44mm, resistência à água 50m e integração perfeita com iOS. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 6
+      "estoque": 0
   },
   {
       "id": "rr-apple-watch-ultra3-49-black",
@@ -1254,7 +1254,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5647289/0_c636e66c-b31e-49b1-9dde-7f36325fa745.jpeg.jpg?v=639263849923430000",
       "descricao": "O relógio mais robusto e capaz da Apple: Apple Watch Ultra 3 de 49mm com Caixa Preta de Titânio e Pulseira em Tecido de alta resistência. Conta com GPS de dupla frequência (L1 e L5) ultriso, tela de cristal de safira plana superbrilhante, Botão de Ação personalizável, sirene integrada, resistência à água de 100m e bateria para vários dias de aventura. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 4
+      "estoque": 0
   },
   {
       "id": "rr-apple-watch-ultra3-49-natural",
@@ -1269,7 +1269,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "tag": "Favorito no DF",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5381482/0_0_675b42c9447c42f8bd09ebf8.jpg?v=639215536982530000",
       "descricao": "Apple Watch Ultra 3 de 49mm com Caixa em Titânio Natural Aeroespacial e Pulseira em Tecido Azul. Projetado para atletas de resistência, trilhas e esportes aquáticos, com cristal de safira frontal, GPS de precisão dupla e métricas avançadas de corrida, ciclismo e mergulho. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 4
+      "estoque": 0
   },
   {
       "id": "rr-apple-macbook-neo-256-azul",
@@ -1530,16 +1530,16 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "id": "rr-apple-ipadair-m4-11-128-spacegray",
       "nome": "iPad Air M4 11\" 128GB Wi-Fi - Space Gray",
       "categoria": "Eletrônicos & Smartphones",
-      "precoCusto": 4900,
-      "precoDe": 5635,
-      "precoPor": 4900,
+      "precoCusto": 5399,
+      "precoDe": 6209,
+      "precoPor": 5399,
       "maxParcelasSemJuros": 12,
       "avaliacao": 4.9,
       "avaliacoesCount": 111,
       "tag": "Mais Vendido",
       "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5396163/0_0_67dcb5c72954dd4c58245616.jpg?v=639217385254230000",
       "descricao": "iPad Air de 11 polegadas com Chip Apple M4 e 128GB Wi-Fi na cor Space Gray (Cinza-Espacial). Equilíbrio perfeito entre potência profissional e leveza para estudos, concursos, leitura de PDFs e criação de conteúdo. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
-      "estoque": 6
+      "estoque": 5
   },
   {
       "id": "rr-apple-ipadair-m4-11-256-spacegray",

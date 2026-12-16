@@ -211,8 +211,12 @@ Verifique até o final
 
 type FilterTab = 'todos' | 'alterados' | 'zerados' | 'sem_match' | 'fora_lista';
 
-function isIphoneCatalogProduct(p: Product): boolean {
-  return p.id.startsWith('rr-apple-') && /\biphone\b/i.test(p.nome);
+function isAppleCatalogProduct(p: Product): boolean {
+  if (p.id.startsWith('rr-apple-')) return true;
+  if (/\b(cabo|capa|pel[ií]cula|carregador|suporte|adaptador|case)\b/i.test(p.nome)) return false;
+  return /\b(iphone|ipad|macbook|imac|mac mini|apple watch|airpods|airtag|magic keyboard|magic mouse|magic trackpad|apple pencil)\b/i.test(
+    p.nome
+  );
 }
 
 export default function ApplePriceUpdaterModal({
@@ -254,17 +258,17 @@ export default function ApplePriceUpdaterModal({
   };
 
   const listHasIphones = useMemo(
-    () => items.some((i) => /\biphone\b/i.test(i.header)),
+    () => items.some((i) => /\b(iphone|ipad|macbook|watch|airpods)\b/i.test(i.header)),
     [items]
   );
 
-  // iPhones já cadastrados no catálogo que NÃO vieram na lista colada -> ficarão riscados como "Em falta" (estoque 0)
+  // Produtos Apple já cadastrados no catálogo que NÃO vieram na lista colada -> ficarão riscados como "Em falta" (estoque 0)
   const unlistedIphones = useMemo(() => {
     if (!listHasIphones) return [];
     const matchedIds = new Set(
       items.filter((i) => i.selected && i.matchedProductId && !i.isZerou).map((i) => i.matchedProductId!)
     );
-    return products.filter((p) => isIphoneCatalogProduct(p) && !matchedIds.has(p.id));
+    return products.filter((p) => isAppleCatalogProduct(p) && !matchedIds.has(p.id));
   }, [items, products, listHasIphones]);
 
   const stats = useMemo(() => {
@@ -359,67 +363,54 @@ export default function ApplePriceUpdaterModal({
     setIsPublishing(true);
     try {
       // 1. Atualiza produtos existentes no catálogo:
-      //    - iPhones da lista recebem preço atualizado e estoque ativo
-      //    - iPhones FORA da lista (ou marcados "zerou") permanecem no catálogo com estoque 0 ("Em falta" / riscado)
-      const updatedCatalog = products.map((prod) => {
-        const itemUpdate = selectedMatched.find((it) => it.matchedProductId === prod.id);
-        if (!itemUpdate) {
-          if (markUnlistedIphonesOutOfStock && listHasIphones && isIphoneCatalogProduct(prod)) {
-            markedEmFaltaCount++;
+      //    - Produtos Apple presentes na lista recebem preço atualizado e estoque ativo
+      //    - Produtos Apple FORA da lista (ou marcados "zerou") permanecem no catálogo com estoque 0 ("Em falta" / riscado)
+      const updatedCatalog = products
+        .filter((prod) => !(prod.id.startsWith('sm-') && isAppleCatalogProduct(prod)))
+        .map((prod) => {
+          const itemUpdate = selectedMatched.find((it) => it.matchedProductId === prod.id);
+          if (!itemUpdate) {
+            if (markUnlistedIphonesOutOfStock && listHasIphones && isAppleCatalogProduct(prod)) {
+              markedEmFaltaCount++;
+              return {
+                ...prod,
+                estoque: 0,
+              };
+            }
+            return prod;
+          }
+
+          if (itemUpdate.isZerou && zeroOutStock) {
+            if (isAppleCatalogProduct(prod)) markedEmFaltaCount++;
             return {
               ...prod,
               estoque: 0,
+              descricao: prod.descricao.includes('(Em falta)')
+                ? prod.descricao
+                : `${prod.descricao.replace(/\s*\(Aguardando reposição de lote\)/g, '')} (Em falta)`,
             };
           }
 
-          const gKey = getSiblingGroupKey(prod.id);
-          const siblingPrice = gKey ? siblingGroupFallbackPrice.get(gKey) : undefined;
-          if (siblingPrice && siblingPrice > 0) {
-            const parcelas = siblingPrice >= 200 ? 12 : siblingPrice >= 80 ? 6 : 3;
+          if (!itemUpdate.isZerou && itemUpdate.price > 0) {
+            const precoIntegral = itemUpdate.price;
+            const parcelas = precoIntegral >= 200 ? 12 : precoIntegral >= 80 ? 6 : 3;
             return {
               ...prod,
-              precoCusto: siblingPrice,
-              precoDe: Math.round(siblingPrice * 1.15),
-              precoPor: siblingPrice,
-              precoPix: siblingPrice,
+              precoCusto: precoIntegral,
+              precoDe: Math.round(precoIntegral * 1.15),
+              precoPor: precoIntegral,
+              precoPix: precoIntegral, // Regra integral de atacado sem desconto no PIX
               maxParcelasSemJuros: parcelas,
-              parcelamento: formatInstallment(siblingPrice, parcelas),
+              parcelamento: formatInstallment(precoIntegral, parcelas),
+              estoque: prod.estoque === 0 ? 5 : prod.estoque,
+              descricao: prod.descricao
+                .replace(/\s*\(Aguardando reposição de lote\)/g, '')
+                .replace(/\s*\(Em falta\)/g, ''),
             };
           }
+
           return prod;
-        }
-
-        if (itemUpdate.isZerou && zeroOutStock) {
-          if (isIphoneCatalogProduct(prod)) markedEmFaltaCount++;
-          return {
-            ...prod,
-            estoque: 0,
-            descricao: prod.descricao.includes('(Em falta)')
-              ? prod.descricao
-              : `${prod.descricao.replace(/\s*\(Aguardando reposição de lote\)/g, '')} (Em falta)`,
-          };
-        }
-
-        if (!itemUpdate.isZerou && itemUpdate.price > 0) {
-          const precoIntegral = itemUpdate.price;
-          const parcelas = precoIntegral >= 200 ? 12 : precoIntegral >= 80 ? 6 : 3;
-          return {
-            ...prod,
-            precoCusto: precoIntegral,
-            precoDe: Math.round(precoIntegral * 1.15),
-            precoPor: precoIntegral,
-            precoPix: precoIntegral, // Regra integral de atacado sem desconto no PIX
-            maxParcelasSemJuros: parcelas,
-            parcelamento: formatInstallment(precoIntegral, parcelas),
-            estoque: prod.estoque === 0 ? 5 : prod.estoque,
-            descricao: prod.descricao
-              .replace(/\s*\(Aguardando reposição de lote\)/g, '')
-              .replace(/\s*\(Em falta\)/g, ''),
-          };
-        }
-
-        return prod;
-      });
+        });
 
       // 2. Cria novos produtos detectados que ainda não existiam
       const newProductsCreated: Product[] = [];
@@ -563,7 +554,7 @@ export default function ApplePriceUpdaterModal({
                 </div>
 
                 <div className="p-3 rounded-xl bg-red-950/25 border border-red-900/50">
-                  <span className="text-[10px] uppercase font-bold text-red-300">iPhones Em Falta</span>
+                  <span className="text-[10px] uppercase font-bold text-red-300">Apple Em Falta</span>
                   <p className="text-lg sm:text-xl font-bold text-red-400 mt-0.5">{stats.unlistedCount}</p>
                   <p className="text-[10px] text-red-300/80">Fora da lista (riscados)</p>
                 </div>
@@ -686,8 +677,8 @@ export default function ApplePriceUpdaterModal({
                       className="rounded border-red-700 bg-neutral-900 text-red-500 focus:ring-0"
                     />
                     <span>
-                      Manter <strong>somente os iPhones desta lista em estoque</strong> e marcar os outros{' '}
-                      <strong>{unlistedIphones.length} iPhones</strong> fora da lista como{' '}
+                      Colocar à venda <strong>somente os itens Apple desta lista</strong> e marcar os outros{' '}
+                      <strong>{unlistedIphones.length} produtos Apple</strong> fora da lista como{' '}
                       <strong className="line-through">Em falta</strong> (com risco na vitrine)
                     </span>
                   </label>

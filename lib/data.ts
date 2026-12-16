@@ -24,8 +24,8 @@ export interface Settings {
   banners: HeroBanner[] | null;
 }
 
-export const CURRENT_PRICE_CATALOG_VERSION = 16;
-const ADMIN_CACHE_KEY = 'rr_store_settings_cache_v16';
+export const CURRENT_PRICE_CATALOG_VERSION = 17;
+const ADMIN_CACHE_KEY = 'rr_store_settings_cache_v17';
 
 /** Lê catálogo, fretes e banners publicados (null = ainda não publicado). */
 export async function loadSettings(): Promise<Settings> {
