@@ -504,7 +504,7 @@ const APPLE_STUDIO_IMAGES: Record<string, string> = {
   'ipad-air-m4-spacegray':
     'https://fastshopbr.vtexassets.com/arquivos/ids/5395689/0_0_67dcb5c52954dd4c582455fd.jpg?v=639217367461330000',
   'ipad-11-azul':
-    'https://fastshopbr.vtexassets.com/arquivos/ids/5170323/0_0_67dcb5c82954dd4c58245627.jpg?v=639184418695330000',
+    'https://fastshopbr.vtexassets.com/arquivos/ids/5409289/0_0_67dcb5c42954dd4c582455f3.jpg',
   'ipad-11-silver':
     'https://fastshopbr.vtexassets.com/arquivos/ids/5168636/0_0_67dcb5c62954dd4c58245609.jpg?v=639184331469930000',
   'ipad-11-rosa':
@@ -602,6 +602,11 @@ export function resolveAppleImage(header: string, color: string): string {
   }
   if (norm.includes('ipad')) {
     if (norm.includes('mini')) return APPLE_STUDIO_IMAGES['ipad-mini-7-spacegray'];
+    if (norm.includes('ipad11') || norm.includes('a16')) {
+      if (norm.includes('rosa')) return APPLE_STUDIO_IMAGES['ipad-11-rosa'];
+      if (norm.includes('azul')) return APPLE_STUDIO_IMAGES['ipad-11-azul'];
+      return APPLE_STUDIO_IMAGES['ipad-11-silver'];
+    }
     if (norm.includes('rosa')) return APPLE_STUDIO_IMAGES['ipad-11-rosa'];
     if (norm.includes('azul')) return APPLE_STUDIO_IMAGES['ipad-air-m4-azul'];
     if (norm.includes('spacegray')) return APPLE_STUDIO_IMAGES['ipad-air-m4-spacegray'];

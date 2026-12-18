@@ -1582,7 +1582,7 @@ const rawProducts: Array<Omit<Product, 'precoPix' | 'parcelamento'>> = [
       "avaliacao": 5.0,
       "avaliacoesCount": 132,
       "tag": "Mais Vendido",
-      "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5170323/0_0_67dcb5c82954dd4c58245627.jpg?v=639184418695330000",
+      "imagem": "https://fastshopbr.vtexassets.com/arquivos/ids/5409289/0_0_67dcb5c42954dd4c582455f3.jpg",
       "descricao": "Apple iPad 11ª Geração com Chip A16, 128GB Wi-Fi na cor Azul. Tela Liquid Retina de 10,9 polegadas de ponta a ponta, câmera frontal horizontal de 12MP, conector USB-C e excelente autonomia para estudos, concursos e lazer. | Pagamento: 100% no PIX ou Dinheiro (sem fiado). Aviso Apple RR-MOBILE: Alguns produtos Apple podem constar com data de compra prévia no sistema, o que não significa que o aparelho foi ativado. Para atualizar a data de ativação no site oficial, basta apresentar a nota fiscal entrando em contato pelo 0800 761 0880 (Apple Suporte). Confira o aparelho no ato da retirada — não aceitamos devolução após retirada da loja.",
       "estoque": 5
   },
