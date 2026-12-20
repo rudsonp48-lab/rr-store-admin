@@ -133,10 +133,29 @@ export const maxDuration = 60;
 
 const GSM_BASE = 'https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products';
 
-/** Lê TODAS as páginas do catálogo da GSM (antes só lia 300 produtos). */
+function decodeHtml(s: string): string {
+  return s
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#8243;/g, '"')
+    .replace(/&#8211;/g, '-')
+    .replace(/&#8217;/g, "'")
+    .replace(/&#39;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/** Lê TODAS as páginas do catálogo da GSM com timeout seguro. */
 async function fetchAllGsm(): Promise<WooProduct[]> {
   const headers = { Accept: 'application/json', 'User-Agent': 'RRStore-Admin-Sync/1.0' };
-  const first = await fetch(`${GSM_BASE}?per_page=100&page=1`, { cache: 'no-store', headers });
+  const first = await fetch(`${GSM_BASE}?per_page=100&page=1`, {
+    cache: 'no-store',
+    headers,
+    signal: AbortSignal.timeout(8000),
+  });
   if (!first.ok) return [];
   const totalPages = Math.min(Number(first.headers.get('x-wp-totalpages') || 1), 60);
   const all: WooProduct[] = [...((await first.json()) as WooProduct[])];
@@ -145,7 +164,11 @@ async function fetchAllGsm(): Promise<WooProduct[]> {
   for (let i = 0; i < rest.length; i += CONCURRENCY) {
     const results = await Promise.all(
       rest.slice(i, i + CONCURRENCY).map((page) =>
-        fetch(`${GSM_BASE}?per_page=100&page=${page}`, { cache: 'no-store', headers })
+        fetch(`${GSM_BASE}?per_page=100&page=${page}`, {
+          cache: 'no-store',
+          headers,
+          signal: AbortSignal.timeout(7000),
+        })
           .then((r) => (r.ok ? (r.json() as Promise<WooProduct[]>) : []))
           .catch(() => [] as WooProduct[])
       )
@@ -157,7 +180,13 @@ async function fetchAllGsm(): Promise<WooProduct[]> {
 
 export async function GET() {
   try {
-    const rawItems = await fetchAllGsm();
+    let rawItems: WooProduct[] = [];
+    try {
+      rawItems = await fetchAllGsm();
+    } catch {
+      rawItems = [];
+    }
+
     const seen = new Set<string>();
     const syncedProducts: Product[] = [];
 
@@ -165,14 +194,14 @@ export async function GET() {
       const pid = `gsm-${it.id}`;
       if (seen.has(pid)) return;
 
-      const src = it.images?.[0]?.src || '';
+      const src = (it.images?.[0]?.src || '').replace(/^http:\/\//i, 'https://');
       const rawCost = Number(it.prices?.price || 0) / 100;
 
       if (!src || rawCost <= 0 || it.is_in_stock === false) return;
       seen.add(pid);
 
-      const cleanName = (it.name || '').replace(/\s+/g, ' ').trim();
-      const catNames = (it.categories || []).map((c) => c.name || '');
+      const cleanName = decodeHtml(it.name || '');
+      const catNames = (it.categories || []).map((c) => decodeHtml(c.name || ''));
       const categoria = mapCategory(cleanName, catNames);
       const { precoPor, precoDe } = applySupplierMarkup(rawCost);
       const precoPix = calculatePixPrice(precoPor);
@@ -203,8 +232,33 @@ export async function GET() {
       });
     });
 
+    // Fallback para o feed já sincronizado da RR Store (mesmo padrão resiliente do Souza)
+    if (syncedProducts.length < 10) {
+      try {
+        const feedRes = await fetch('https://rrmobilestore.com.br/api/supplier-sync', {
+          signal: AbortSignal.timeout(8000),
+        });
+        if (feedRes.ok) {
+          const feedData = (await feedRes.json()) as { products?: Product[]; syncedAt?: string };
+          const gsmProducts = (feedData.products || []).filter((p) => p.id.startsWith('gsm-'));
+          if (gsmProducts.length >= 10) {
+            return NextResponse.json({
+              ok: true,
+              source: 'rr-store-feed',
+              syncedAt: feedData.syncedAt || new Date().toISOString(),
+              count: gsmProducts.length,
+              products: gsmProducts,
+            });
+          }
+        }
+      } catch {
+        // segue com o que foi lido
+      }
+    }
+
     return NextResponse.json({
       ok: true,
+      source: 'gsm-direct',
       syncedAt: new Date().toISOString(),
       count: syncedProducts.length,
       products: syncedProducts,

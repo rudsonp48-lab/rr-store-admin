@@ -1,5 +1,6 @@
 import {
   collection,
+  deleteDoc,
   doc,
   getDocs,
   limit,
@@ -26,18 +27,67 @@ export interface Settings {
 
 export const CURRENT_PRICE_CATALOG_VERSION = 17;
 const ADMIN_CACHE_KEY = 'rr_store_settings_cache_v17';
+const MAX_CHUNK_JSON_BYTES = 480_000;
 
-/** Lê catálogo, fretes e banners publicados (null = ainda não publicado). */
+function byteLength(str: string): number {
+  return new TextEncoder().encode(str).length;
+}
+
+function splitProductsIntoChunks(products: Product[], maxBytes = MAX_CHUNK_JSON_BYTES): Product[][] {
+  const chunks: Product[][] = [];
+  let current: Product[] = [];
+  let currentBytes = 64;
+
+  for (const prod of products) {
+    const prodBytes = byteLength(JSON.stringify(prod)) + 4;
+    if (current.length > 0 && currentBytes + prodBytes > maxBytes) {
+      chunks.push(current);
+      current = [prod];
+      currentBytes = 64 + prodBytes;
+    } else {
+      current.push(prod);
+      currentBytes += prodBytes;
+    }
+  }
+  if (current.length > 0) chunks.push(current);
+  return chunks;
+}
+
+/** Lê catálogo, fretes e banners publicados (null = ainda não publicado). Suporta catálogo particionado. */
 export async function loadSettings(): Promise<Settings> {
   const result: Settings = { products: null, regions: null, banners: null };
   try {
     const snap = await getDocs(collection(db, 'rr_store_settings'));
+    let catalogMeta: Record<string, any> | null = null;
+    const catalogParts = new Map<number, Product[]>();
+
     snap.forEach((d) => {
       const data = d.data();
-      if (d.id === 'catalog' && Array.isArray(data.products)) result.products = data.products;
+      if (d.id === 'catalog') {
+        catalogMeta = data;
+      } else if (d.id.startsWith('catalog_part_')) {
+        const idx = Number(d.id.replace('catalog_part_', ''));
+        if (!Number.isNaN(idx) && Array.isArray(data.products)) {
+          catalogParts.set(idx, data.products as Product[]);
+        }
+      }
       if (d.id === 'shipping' && Array.isArray(data.regions)) result.regions = data.regions;
       if (d.id === 'banners' && Array.isArray(data.banners)) result.banners = data.banners;
     });
+
+    if (catalogMeta) {
+      const meta = catalogMeta as Record<string, any>;
+      if (meta.chunked && typeof meta.chunkCount === 'number' && meta.chunkCount > 0) {
+        const merged: Product[] = [];
+        for (let i = 0; i < meta.chunkCount; i++) {
+          const part = catalogParts.get(i);
+          if (part) merged.push(...part);
+        }
+        if (merged.length > 0) result.products = merged;
+      } else if (Array.isArray(meta.products)) {
+        result.products = meta.products as Product[];
+      }
+    }
   } catch (err) {
     console.warn('Erro ao carregar do Firestore, tentando cache local:', err);
     try {
@@ -89,9 +139,15 @@ export async function saveCatalog(products: Product[]): Promise<void> {
       ...p,
       priceCatalogVersion: CURRENT_PRICE_CATALOG_VERSION,
     };
-    const gallery = p.gallery || FASTSHOP_GALLERY[p.id];
-    if (Array.isArray(gallery) && gallery.length > 0) {
-      item.gallery = gallery;
+    // Evita duplicar no Firestore galerias estáticas já embutidas na loja (economiza ~500KB)
+    const staticGal = FASTSHOP_GALLERY[p.id];
+    const isSameAsStatic =
+      Array.isArray(p.gallery) &&
+      Array.isArray(staticGal) &&
+      p.gallery.length === staticGal.length &&
+      p.gallery[0] === staticGal[0];
+    if (Array.isArray(p.gallery) && p.gallery.length > 0 && !isSameAsStatic) {
+      item.gallery = p.gallery;
     } else {
       delete item.gallery;
     }
@@ -110,14 +166,60 @@ export async function saveCatalog(products: Product[]): Promise<void> {
 
   try {
     const cleanProducts = stripUndefined(stampedProducts);
-    const payload = {
-      products: cleanProducts,
-      priceCatalogVersion: CURRENT_PRICE_CATALOG_VERSION,
-      totalCount: cleanProducts.length,
-      updatedAtIso: new Date().toISOString(),
-      updatedAt: serverTimestamp(),
-    };
-    await setDoc(doc(db, 'rr_store_settings', 'catalog'), payload);
+    const updatedAtIso = new Date().toISOString();
+    const chunks = splitProductsIntoChunks(cleanProducts);
+
+    if (chunks.length <= 1) {
+      await setDoc(doc(db, 'rr_store_settings', 'catalog'), {
+        chunked: false,
+        chunkCount: 0,
+        products: cleanProducts,
+        priceCatalogVersion: CURRENT_PRICE_CATALOG_VERSION,
+        totalCount: cleanProducts.length,
+        updatedAtIso,
+        updatedAt: serverTimestamp(),
+      });
+    } else {
+      // Grava todos os blocos em paralelo (cada bloco <= 480KB, bem abaixo do limite de 1MB do Firestore)
+      await Promise.all(
+        chunks.map((chunkProducts, index) =>
+          setDoc(doc(db, 'rr_store_settings', `catalog_part_${index}`), {
+            partIndex: index,
+            chunkCount: chunks.length,
+            products: chunkProducts,
+            updatedAtIso,
+          })
+        )
+      );
+
+      // Atualiza o manifesto principal apontando para os blocos gravados
+      await setDoc(doc(db, 'rr_store_settings', 'catalog'), {
+        chunked: true,
+        chunkCount: chunks.length,
+        products: [],
+        priceCatalogVersion: CURRENT_PRICE_CATALOG_VERSION,
+        totalCount: cleanProducts.length,
+        updatedAtIso,
+        updatedAt: serverTimestamp(),
+      });
+    }
+
+    // Remove eventuais blocos antigos sobressalentes em segundo plano
+    try {
+      const existingSnap = await getDocs(collection(db, 'rr_store_settings'));
+      const deletions: Promise<void>[] = [];
+      existingSnap.forEach((d) => {
+        if (d.id.startsWith('catalog_part_')) {
+          const idx = Number(d.id.replace('catalog_part_', ''));
+          if (!Number.isNaN(idx) && (chunks.length <= 1 || idx >= chunks.length)) {
+            deletions.push(deleteDoc(doc(db, 'rr_store_settings', d.id)));
+          }
+        }
+      });
+      if (deletions.length > 0) await Promise.allSettled(deletions);
+    } catch {
+      // Limpeza best-effort não bloqueia publicação
+    }
   } catch (err) {
     console.warn('Falha ao gravar no Firestore, catálogo salvo no cache do painel:', err);
     const code = (err as { code?: string })?.code;
