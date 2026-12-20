@@ -148,8 +148,8 @@ function decodeHtml(s: string): string {
     .trim();
 }
 
-/** Lê TODAS as páginas do catálogo da GSM com timeout seguro. */
-async function fetchAllGsm(): Promise<WooProduct[]> {
+/** Lê páginas do catálogo da GSM com timeout seguro. */
+async function fetchAllGsm(maxPages = 60): Promise<WooProduct[]> {
   const headers = { Accept: 'application/json', 'User-Agent': 'RRStore-Admin-Sync/1.0' };
   const first = await fetch(`${GSM_BASE}?per_page=100&page=1`, {
     cache: 'no-store',
@@ -157,7 +157,7 @@ async function fetchAllGsm(): Promise<WooProduct[]> {
     signal: AbortSignal.timeout(8000),
   });
   if (!first.ok) return [];
-  const totalPages = Math.min(Number(first.headers.get('x-wp-totalpages') || 1), 60);
+  const totalPages = Math.min(Number(first.headers.get('x-wp-totalpages') || 1), maxPages);
   const all: WooProduct[] = [...((await first.json()) as WooProduct[])];
   const rest = Array.from({ length: Math.max(0, totalPages - 1) }, (_, i) => i + 2);
   const CONCURRENCY = 6;
@@ -178,11 +178,18 @@ async function fetchAllGsm(): Promise<WooProduct[]> {
   return all;
 }
 
-export async function GET() {
+export async function GET(request: Request) {
   try {
+    const { searchParams } = new URL(request.url);
+    // Abas atualizadas enviam ?chunked=1 (suportam gravação particionada no Firestore).
+    // Abas antigas abertas em cache recebem um lote seguro (<= 450 itens) para nunca estourar o limite de 1MB do Firestore.
+    const supportsChunked = searchParams.get('chunked') === '1';
+    const maxPages = supportsChunked ? 60 : 5;
+    const maxProducts = supportsChunked ? Infinity : 450;
+
     let rawItems: WooProduct[] = [];
     try {
-      rawItems = await fetchAllGsm();
+      rawItems = await fetchAllGsm(maxPages);
     } catch {
       rawItems = [];
     }
@@ -190,14 +197,16 @@ export async function GET() {
     const seen = new Set<string>();
     const syncedProducts: Product[] = [];
 
-    rawItems.forEach((it, idx) => {
+    for (let idx = 0; idx < rawItems.length; idx++) {
+      if (syncedProducts.length >= maxProducts) break;
+      const it = rawItems[idx];
       const pid = `gsm-${it.id}`;
-      if (seen.has(pid)) return;
+      if (seen.has(pid)) continue;
 
       const src = (it.images?.[0]?.src || '').replace(/^http:\/\//i, 'https://');
       const rawCost = Number(it.prices?.price || 0) / 100;
 
-      if (!src || rawCost <= 0 || it.is_in_stock === false) return;
+      if (!src || rawCost <= 0 || it.is_in_stock === false) continue;
       seen.add(pid);
 
       const cleanName = decodeHtml(it.name || '');
@@ -230,7 +239,7 @@ export async function GET() {
         descricao: `Produto ${brand}${sku ? ` (Ref: ${sku})` : ''} sincronizado em tempo real com o estoque do fornecedor em Brasília-DF.`,
         estoque,
       });
-    });
+    }
 
     // Fallback para o feed já sincronizado da RR Store (mesmo padrão resiliente do Souza)
     if (syncedProducts.length < 10) {
@@ -240,11 +249,14 @@ export async function GET() {
         });
         if (feedRes.ok) {
           const feedData = (await feedRes.json()) as { products?: Product[]; syncedAt?: string };
-          const gsmProducts = (feedData.products || []).filter((p) => p.id.startsWith('gsm-'));
+          const gsmProducts = (feedData.products || [])
+            .filter((p) => p.id.startsWith('gsm-'))
+            .slice(0, Number.isFinite(maxProducts) ? maxProducts : undefined);
           if (gsmProducts.length >= 10) {
             return NextResponse.json({
               ok: true,
               source: 'rr-store-feed',
+              chunkedMode: supportsChunked,
               syncedAt: feedData.syncedAt || new Date().toISOString(),
               count: gsmProducts.length,
               products: gsmProducts,
@@ -259,6 +271,7 @@ export async function GET() {
     return NextResponse.json({
       ok: true,
       source: 'gsm-direct',
+      chunkedMode: supportsChunked,
       syncedAt: new Date().toISOString(),
       count: syncedProducts.length,
       products: syncedProducts,

@@ -108,6 +108,7 @@ function emptyProduct(): Product {
 export default function ProductsPanel({ products, isPublished, publish }: Props) {
   const [search, setSearch] = useState('');
   const [cat, setCat] = useState('Todos');
+  const [visibleCount, setVisibleCount] = useState(120);
   const [editing, setEditing] = useState<Product | null>(null);
   const [isNew, setIsNew] = useState(false);
   const [saving, setSaving] = useState(false);
@@ -205,7 +206,7 @@ export default function ProductsPanel({ products, isPublished, publish }: Props)
   };
 
   const syncSupplierNow = () =>
-    syncFromEndpoint('/api/supplier-sync', 'GSM Digital', setSyncingSupplier);
+    syncFromEndpoint('/api/supplier-sync?chunked=1', 'GSM Digital', setSyncingSupplier);
 
   const syncSouzaNow = () =>
     syncFromEndpoint('/api/sousa-sync', 'Souza Eletrônicos', setSyncingSouza);
@@ -357,12 +358,22 @@ export default function ProductsPanel({ products, isPublished, publish }: Props)
           <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-neutral-500" />
           <input
             value={search}
-            onChange={(e) => setSearch(e.target.value)}
+            onChange={(e) => {
+              setSearch(e.target.value);
+              setVisibleCount(120);
+            }}
             placeholder="Buscar produto…"
             className={`${inputCls} pl-9`}
           />
         </div>
-        <select value={cat} onChange={(e) => setCat(e.target.value)} className={`${inputCls} sm:w-72`}>
+        <select
+          value={cat}
+          onChange={(e) => {
+            setCat(e.target.value);
+            setVisibleCount(120);
+          }}
+          className={`${inputCls} sm:w-72`}
+        >
           <option value="Todos">Todas as categorias</option>
           {CATS.map((c) => (
             <option key={c} value={c}>
@@ -373,7 +384,7 @@ export default function ProductsPanel({ products, isPublished, publish }: Props)
       </div>
 
       <ul className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
-        {filtered.map((p) => {
+        {filtered.slice(0, visibleCount).map((p) => {
           const m = calcProfitMetrics(p.precoCusto ?? 0, p.precoPor, p.precoPix);
           const isOutOfStock = (p.estoque ?? 0) <= 0;
           return (
@@ -449,6 +460,21 @@ export default function ProductsPanel({ products, isPublished, publish }: Props)
           </li>
         )}
       </ul>
+
+      {filtered.length > visibleCount && (
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-2 pt-2">
+          <button
+            type="button"
+            onClick={() => setVisibleCount((c) => c + 120)}
+            className={`${btnGhost} text-xs sm:text-sm`}
+          >
+            Mostrar mais ({Math.min(120, filtered.length - visibleCount)} de {filtered.length - visibleCount} restantes)
+          </button>
+          <span className="text-xs text-neutral-500">
+            Exibindo {visibleCount} de {filtered.length} produtos
+          </span>
+        </div>
+      )}
 
       {editing && (
         <div className="fixed inset-0 z-40 bg-black/75 flex items-end sm:items-center justify-center">

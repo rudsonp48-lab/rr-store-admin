@@ -17,6 +17,7 @@ import { DFRegion, HeroBanner, Product } from '../types/store';
 import { DF_REGIONS, formatInstallment, PRODUCTS } from '../data/defaults';
 import { SITE_URL } from '../lib/firebase';
 import {
+  ADMIN_BUILD_VERSION,
   CURRENT_PRICE_CATALOG_VERSION,
   friendlyError,
   loadSettings,
@@ -51,6 +52,22 @@ export default function Dashboard({ user, onLogout }: { user: User; onLogout: ()
   const [banners, setBanners] = useState<HeroBanner[]>([]);
   const [published, setPublished] = useState({ products: false, regions: false, banners: false });
   const [toast, setToast] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
+  const [updateAvailable, setUpdateAvailable] = useState(false);
+
+  const checkForPanelUpdate = useCallback(async () => {
+    try {
+      const res = await fetch('/api/version', { cache: 'no-store' });
+      if (!res.ok) return false;
+      const data = (await res.json()) as { version?: string };
+      if (data.version && data.version !== ADMIN_BUILD_VERSION) {
+        setUpdateAvailable(true);
+        return true;
+      }
+    } catch {
+      // ignore
+    }
+    return false;
+  }, []);
 
   const notify = useCallback((type: 'ok' | 'err', text: string) => {
     setToast({ type, text });
@@ -145,7 +162,22 @@ export default function Dashboard({ user, onLogout }: { user: User; onLogout: ()
 
   useEffect(() => {
     refresh();
-  }, [refresh]);
+    checkForPanelUpdate();
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') checkForPanelUpdate();
+    };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => document.removeEventListener('visibilitychange', onVisible);
+  }, [refresh, checkForPanelUpdate]);
+
+  const handleHeaderRefresh = async () => {
+    const hasUpdate = await checkForPanelUpdate();
+    if (hasUpdate) {
+      window.location.reload();
+      return;
+    }
+    await refresh();
+  };
 
   // Grava primeiro; só atualiza a tela se o Firebase confirmar.
   const publishProducts = async (next: Product[], okMsg = 'Catálogo publicado na loja.') => {
@@ -196,7 +228,7 @@ export default function Dashboard({ user, onLogout }: { user: User; onLogout: ()
             <p className="text-[10px] sm:text-[11px] text-neutral-500 truncate">{user.email}</p>
           </div>
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-            <button onClick={refresh} className={`${btnGhost} !px-2.5 !py-2`} aria-label="Recarregar" title="Recarregar">
+            <button onClick={handleHeaderRefresh} className={`${btnGhost} !px-2.5 !py-2`} aria-label="Recarregar" title="Recarregar">
               <RefreshCw size={15} className={loading ? 'animate-spin' : ''} />
             </button>
             <a href={SITE_URL} target="_blank" rel="noreferrer" className={`${btnGhost} !px-2.5 !py-2 text-xs sm:text-sm`}>
@@ -225,6 +257,18 @@ export default function Dashboard({ user, onLogout }: { user: User; onLogout: ()
       </header>
 
       <main className="flex-1 max-w-6xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6">
+        {updateAvailable && (
+          <div className="mb-4 flex items-center justify-between gap-3 rounded-xl border border-emerald-500/40 bg-emerald-950/40 text-emerald-200 text-xs sm:text-sm p-3">
+            <span>Nova versão do painel disponível. Atualize para usar todos os recursos mais recentes.</span>
+            <button
+              type="button"
+              onClick={() => window.location.reload()}
+              className="shrink-0 rounded-lg bg-emerald-500 px-3 py-1.5 text-xs font-bold text-neutral-950 hover:bg-emerald-400"
+            >
+              Atualizar agora
+            </button>
+          </div>
+        )}
         {loadError && (
           <div className="mb-4 rounded-xl border border-red-900/50 bg-red-950/40 text-red-300 text-sm p-3">
             Não foi possível ler os dados publicados: {loadError} Exibindo os valores padrão.

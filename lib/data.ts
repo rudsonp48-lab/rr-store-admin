@@ -26,21 +26,27 @@ export interface Settings {
 }
 
 export const CURRENT_PRICE_CATALOG_VERSION = 17;
+export const ADMIN_BUILD_VERSION = '2026.12.20-gsm-v2';
 const ADMIN_CACHE_KEY = 'rr_store_settings_cache_v17';
-const MAX_CHUNK_JSON_BYTES = 480_000;
+const MAX_CHUNK_JSON_BYTES = 280_000;
+const MAX_ITEMS_PER_CHUNK = 250;
 
 function byteLength(str: string): number {
   return new TextEncoder().encode(str).length;
 }
 
-function splitProductsIntoChunks(products: Product[], maxBytes = MAX_CHUNK_JSON_BYTES): Product[][] {
+function splitProductsIntoChunks(
+  products: Product[],
+  maxBytes = MAX_CHUNK_JSON_BYTES,
+  maxItems = MAX_ITEMS_PER_CHUNK
+): Product[][] {
   const chunks: Product[][] = [];
   let current: Product[] = [];
   let currentBytes = 64;
 
   for (const prod of products) {
     const prodBytes = byteLength(JSON.stringify(prod)) + 4;
-    if (current.length > 0 && currentBytes + prodBytes > maxBytes) {
+    if (current.length > 0 && (current.length >= maxItems || currentBytes + prodBytes > maxBytes)) {
       chunks.push(current);
       current = [prod];
       currentBytes = 64 + prodBytes;
@@ -168,8 +174,9 @@ export async function saveCatalog(products: Product[]): Promise<void> {
     const cleanProducts = stripUndefined(stampedProducts);
     const updatedAtIso = new Date().toISOString();
     const chunks = splitProductsIntoChunks(cleanProducts);
+    const useChunked = chunks.length > 1 || cleanProducts.length > MAX_ITEMS_PER_CHUNK;
 
-    if (chunks.length <= 1) {
+    if (!useChunked) {
       await setDoc(doc(db, 'rr_store_settings', 'catalog'), {
         chunked: false,
         chunkCount: 0,
@@ -180,17 +187,21 @@ export async function saveCatalog(products: Product[]): Promise<void> {
         updatedAt: serverTimestamp(),
       });
     } else {
-      // Grava todos os blocos em paralelo (cada bloco <= 480KB, bem abaixo do limite de 1MB do Firestore)
-      await Promise.all(
-        chunks.map((chunkProducts, index) =>
-          setDoc(doc(db, 'rr_store_settings', `catalog_part_${index}`), {
-            partIndex: index,
-            chunkCount: chunks.length,
-            products: chunkProducts,
-            updatedAtIso,
+      // Grava blocos em lotes de 4 (cada bloco <= 280KB JSON / <= 250 itens, bem abaixo do limite de 1MB do Firestore)
+      const BATCH_SIZE = 4;
+      for (let i = 0; i < chunks.length; i += BATCH_SIZE) {
+        await Promise.all(
+          chunks.slice(i, i + BATCH_SIZE).map((chunkProducts, offset) => {
+            const index = i + offset;
+            return setDoc(doc(db, 'rr_store_settings', `catalog_part_${index}`), {
+              partIndex: index,
+              chunkCount: chunks.length,
+              products: chunkProducts,
+              updatedAtIso,
+            });
           })
-        )
-      );
+        );
+      }
 
       // Atualiza o manifesto principal apontando para os blocos gravados
       await setDoc(doc(db, 'rr_store_settings', 'catalog'), {
@@ -211,7 +222,7 @@ export async function saveCatalog(products: Product[]): Promise<void> {
       existingSnap.forEach((d) => {
         if (d.id.startsWith('catalog_part_')) {
           const idx = Number(d.id.replace('catalog_part_', ''));
-          if (!Number.isNaN(idx) && (chunks.length <= 1 || idx >= chunks.length)) {
+          if (!Number.isNaN(idx) && (!useChunked || idx >= chunks.length)) {
             deletions.push(deleteDoc(doc(db, 'rr_store_settings', d.id)));
           }
         }
